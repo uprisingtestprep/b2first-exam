@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: make / do / take. Neither side would ___ a concession.",
+    "back": "make a concession. Example: The union refused to make a single concession, so the strike dragged on."
+  },
+  {
+    "id": 2,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: turn / close / shut. Some managers ___ a blind eye to bullying.",
+    "back": "turn a blind eye. Example: The school was accused of turning a blind eye to the problem for years."
+  },
+  {
+    "id": 3,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: path / line / train. The phone call made me lose my ___ of thought.",
+    "back": "train of thought. Example: Sorry, I have lost my train of thought; where was I?"
+  },
+  {
+    "id": 4,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: pay / draw / give. The report aims to ___ attention to hidden costs.",
+    "back": "draw attention to. Example: The article draws attention to the widening gap between city and rural wages."
+  },
+  {
+    "id": 5,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: fall ___ of expectations (short / low / behind).",
+    "back": "fall short of. Example: Sales fell well short of the company's expectations this quarter."
+  },
+  {
+    "id": 6,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: wage a ___ against plastic waste (campaign / fight / protest).",
+    "back": "wage a campaign (or war) against. Example: The charity has waged a long campaign against single-use plastics."
+  },
+  {
+    "id": 7,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: strike a ___ between work and family (balance / level / middle).",
+    "back": "strike a balance. Example: It is not easy to strike a balance between ambition and a healthy private life."
+  },
+  {
+    "id": 8,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: proved beyond ___ doubt (reasonable / sensible / fair).",
+    "back": "beyond reasonable doubt. Example: The jury was satisfied that guilt had been proved beyond reasonable doubt."
+  },
+  {
+    "id": 9,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: keep ___ with changes in technology (pace / step / race).",
+    "back": "keep pace with. Example: Teachers struggle to keep pace with the speed of change in digital tools."
+  },
+  {
+    "id": 10,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: a ___ generalisation (sweeping / broad / wide).",
+    "back": "sweeping generalisation. Example: It is a sweeping generalisation to say that all teenagers dislike reading."
+  },
+  {
+    "id": 11,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: only the ___ of the iceberg (tip / top / end).",
+    "back": "tip of the iceberg. Example: The few complaints we received were just the tip of the iceberg."
+  },
+  {
+    "id": 12,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: widely ___ as the best novel of the decade (regarded / thought / viewed).",
+    "back": "widely regarded as. Example: Her first film is widely regarded as a modern classic."
+  },
+  {
+    "id": 13,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: who will ___ the bill (pay / foot / meet up)? Use the idiom.",
+    "back": "foot the bill. Example: Taxpayers will inevitably be left to foot the bill for the repairs."
+  },
+  {
+    "id": 14,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: we must ___ the deadline (meet / reach / catch).",
+    "back": "meet a deadline. Example: The team worked through the weekend in order to meet the deadline."
+  },
+  {
+    "id": 15,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: a ___ of luck (stroke / piece / hit). Fixed phrase.",
+    "back": "a stroke of luck. Example: Finding a flat so close to work was a real stroke of luck."
+  },
+  {
+    "id": 16,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: she managed to ___ the odds and recover (beat / win / pass).",
+    "back": "beat the odds. Example: Against all expectations, the small firm beat the odds and survived the recession."
+  },
+  {
+    "id": 17,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: the shop barely managed to ___ a profit (turn / run / do).",
+    "back": "turn a profit. Example: The restaurant took three years to turn a profit."
+  },
+  {
+    "id": 18,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: new research may ___ light on the mystery (shed / put / cast up).",
+    "back": "shed light on (or throw light on). Example: The diaries shed new light on the writer's final years."
+  },
+  {
+    "id": 19,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: the sequel is a ___ cry from the original (far / long / wide).",
+    "back": "a far cry from. Example: Her tiny office was a far cry from the glamorous workplace she had imagined."
+  },
+  {
+    "id": 20,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Collocation gap: I am at a ___ to explain his behaviour (loss / lack / low).",
+    "back": "at a loss. Example: Faced with the technical error, the engineers were at a loss to explain it."
+  },
+  {
+    "id": 21,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: all members must adhere ___ the code of conduct.",
+    "back": "adhere to. Example: Companies that fail to adhere to safety regulations risk heavy fines."
+  },
+  {
+    "id": 22,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: factories must comply ___ new emission limits.",
+    "back": "comply with. Example: All contractors are required to comply with the health and safety guidelines."
+  },
+  {
+    "id": 23,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: she attributes her success ___ years of hard work.",
+    "back": "attribute (something) to. Example: Scientists attribute the decline in bee numbers to habitat loss."
+  },
+  {
+    "id": 24,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: nothing can account ___ the sudden drop in sales.",
+    "back": "account for. Example: Bad weather alone cannot account for such a poor harvest."
+  },
+  {
+    "id": 25,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: the firm was quick to capitalise ___ its rival's mistake.",
+    "back": "capitalise on. Example: The shop capitalised on the craze by stocking every new gadget."
+  },
+  {
+    "id": 26,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: the menu aims to cater ___ all tastes.",
+    "back": "cater for (or cater to). Example: The hotel caters for guests with a wide range of dietary needs."
+  },
+  {
+    "id": 27,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: parents take great pride ___ their children's achievements.",
+    "back": "take pride in. Example: The chef takes real pride in sourcing every ingredient locally."
+  },
+  {
+    "id": 28,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition and form gap: she objected ___ (be) treated like a child.",
+    "back": "objected to being treated. Here 'to' is a preposition, so the verb takes -ing. Example: He objected to being asked to work late again."
+  },
+  {
+    "id": 29,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: nothing could deter him ___ trying again.",
+    "back": "deter (someone) from (doing). Example: The high fees did not deter students from applying."
+  },
+  {
+    "id": 30,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Preposition gap: the old equipment was disposed ___ last year.",
+    "back": "dispose of. Example: Hazardous waste must be disposed of carefully and legally."
+  },
+  {
+    "id": 31,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: come across as",
+    "back": "to give a particular impression. Example: She comes across as confident, although she admits to feeling nervous before every talk."
+  },
+  {
+    "id": 32,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: bring about",
+    "back": "to cause something to happen. Example: The new law brought about a dramatic fall in street crime."
+  },
+  {
+    "id": 33,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: fall through",
+    "back": "to fail to happen. Example: Our holiday plans fell through when the airline cancelled the flight."
+  },
+  {
+    "id": 34,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: iron out",
+    "back": "to solve small problems or difficulties. Example: We still need to iron out a few details in the contract."
+  },
+  {
+    "id": 35,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: pin down",
+    "back": "to identify or describe something exactly. Example: Doctors could not pin down the cause of her headaches."
+  },
+  {
+    "id": 36,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: tone down",
+    "back": "to make something less extreme or offensive. Example: The editor asked him to tone down his criticism of the council."
+  },
+  {
+    "id": 37,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: play down",
+    "back": "to make something seem less important than it is. Example: The minister tried to play down the seriousness of the leak."
+  },
+  {
+    "id": 38,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: stem from",
+    "back": "to have its origin in something. Example: Many of her fears stem from a difficult childhood."
+  },
+  {
+    "id": 39,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: hold back",
+    "back": "to hesitate or stop yourself from doing something. Example: He held back from criticising the plan until he had seen the figures."
+  },
+  {
+    "id": 40,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: look into",
+    "back": "to investigate. Example: The council has promised to look into complaints about noise from the new road."
+  },
+  {
+    "id": 41,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning and pattern: get round to",
+    "back": "to find time to do something finally; followed by -ing. Example: I never got round to replying to her letter."
+  },
+  {
+    "id": 42,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning and pattern: live up to",
+    "back": "to be as good as expected or promised. Example: The hotel failed to live up to its glowing reviews."
+  },
+  {
+    "id": 43,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning and pattern: get away with",
+    "back": "to avoid punishment for something wrong. Example: She is lucky to have got away with such a careless mistake."
+  },
+  {
+    "id": 44,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: back out of",
+    "back": "to withdraw from an agreement or promise. Example: The investor backed out of the deal at the last minute."
+  },
+  {
+    "id": 45,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: wind up (informal)",
+    "back": "to end up in a situation, usually unplanned. Example: He started as a part-time cleaner and wound up running the whole company."
+  },
+  {
+    "id": 46,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: branch out",
+    "back": "to start doing something new in addition to your usual activity. Example: The bakery branched out into catering last year."
+  },
+  {
+    "id": 47,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: phase out",
+    "back": "to stop using or providing something gradually. Example: The city plans to phase out diesel buses by 2030."
+  },
+  {
+    "id": 48,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: rule out",
+    "back": "to decide that something is not possible or suitable. Example: Police have not ruled out the possibility of arson."
+  },
+  {
+    "id": 49,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: chip in (informal)",
+    "back": "to contribute money or help. Example: Everyone chipped in to buy her a leaving present."
+  },
+  {
+    "id": 50,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: boil down to",
+    "back": "to be basically the result of one main factor. Example: In the end, the whole argument boils down to trust."
+  },
+  {
+    "id": 51,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: set back",
+    "back": "to delay or slow progress. Example: Heavy storms set the building project back by several weeks."
+  },
+  {
+    "id": 52,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Meaning: weed out",
+    "back": "to remove people or things that are unwanted or unsuitable. Example: The first interview is designed to weed out unsuitable candidates."
+  },
+  {
+    "id": 53,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: persuade or convince? One changes a belief, the other leads to an action.",
+    "back": "convince = make someone believe something; persuade = make someone do something. Example: She convinced me the plan was sound, then persuaded me to invest."
+  },
+  {
+    "id": 54,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: glare",
+    "back": "to look at someone angrily for a long time. Example: The driver glared at the cyclist who had cut in front of him."
+  },
+  {
+    "id": 55,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: mutter",
+    "back": "to speak quietly and unclearly, often because you are annoyed. Example: He muttered something about the bill and left without a word."
+  },
+  {
+    "id": 56,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: presume (against assume)",
+    "back": "to suppose something is true with good reason but without proof; more formal. Example: I presume you have read the contract before signing it."
+  },
+  {
+    "id": 57,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: blatant",
+    "back": "done openly, without shame, and usually bad. Example: The advert was a blatant attempt to mislead customers."
+  },
+  {
+    "id": 58,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: tenacious",
+    "back": "refusing to give up; determined, often in a positive way. Example: A tenacious reporter, she pursued the story for three years."
+  },
+  {
+    "id": 59,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: scrutinise",
+    "back": "to examine very carefully and in detail. Example: Auditors scrutinised every invoice for signs of fraud."
+  },
+  {
+    "id": 60,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Shade: meticulous",
+    "back": "very careful about small details. Example: His meticulous notes made the research easy to repeat."
+  },
+  {
+    "id": 61,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'persist'. Give the noun, adjective and adverb.",
+    "back": "persistence, persistent, persistently. Example: Her persistence paid off when the board finally approved the plan."
+  },
+  {
+    "id": 62,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'emphasise'. Give the noun, adjective and adverb.",
+    "back": "emphasis, emphatic, emphatically. Example: The minister emphatically denied that any cuts were planned."
+  },
+  {
+    "id": 63,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'compete'. Give the noun, adjective and adverb.",
+    "back": "competition, competitive, competitively. Example: The firm offers competitively priced holidays."
+  },
+  {
+    "id": 64,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'deceive'. Give the noun, adjective and adverb.",
+    "back": "deception, deceptive, deceptively. Example: The hill looks deceptively easy from the road."
+  },
+  {
+    "id": 65,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'predict'. Give the noun, adjective and adverb.",
+    "back": "prediction, predictable, predictably. Example: Predictably, the shop was empty after the sale ended."
+  },
+  {
+    "id": 66,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'appreciate'. Give the noun, adjective and adverb.",
+    "back": "appreciation, appreciative, appreciatively. Example: The audience applauded appreciatively after the last piece."
+  },
+  {
+    "id": 67,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'vary'. Give a noun and an adjective and an adverb that are commonly used.",
+    "back": "variety (noun), various (adjective), variously (adverb). Example: The festival was described variously as brilliant and chaotic."
+  },
+  {
+    "id": 68,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Word family: stem 'hesitate'. Give the noun, adjective and adverb.",
+    "back": "hesitation, hesitant, hesitantly. Example: She answered hesitantly, unsure whether to trust him."
+  },
+  {
+    "id": 69,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: She suggested me to take a break.",
+    "back": "She suggested that I take a break, or She suggested taking a break. 'Suggest' is not followed by an object plus to-infinitive."
+  },
+  {
+    "id": 70,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: I look forward to meet you next week.",
+    "back": "I look forward to meeting you. Here 'to' is a preposition, so it must be followed by -ing."
+  },
+  {
+    "id": 71,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: He insisted to pay for everyone.",
+    "back": "He insisted on paying for everyone. 'Insist' takes on plus -ing, or insist that he should pay."
+  },
+  {
+    "id": 72,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: Despite of the rain, the match went ahead.",
+    "back": "Despite the rain, or In spite of the rain. Despite is never followed by 'of'."
+  },
+  {
+    "id": 73,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: The committee consists from ten volunteers.",
+    "back": "The committee consists of ten volunteers. The correct preposition after 'consist' is 'of'."
+  },
+  {
+    "id": 74,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: They discussed about the new budget for hours.",
+    "back": "They discussed the new budget for hours. 'Discuss' is followed directly by its object, with no preposition."
+  },
+  {
+    "id": 75,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: The manager made us to stay late again.",
+    "back": "The manager made us stay late again. After 'make' plus object, use the bare infinitive; in the passive, we were made to stay."
+  },
+  {
+    "id": 76,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Fix the error: I am not used to get up so early.",
+    "back": "I am not used to getting up so early. In 'be used to', the 'to' is a preposition, so -ing follows."
+  },
+  {
+    "id": 77,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Key word ACCUSED. 'Reporters say the minister lied to parliament.' The minister ___ lying to parliament.",
+    "back": "has been accused of. That is four words, within the 2 to 5 word limit. Example answer: The minister has been accused of lying to parliament."
+  },
+  {
+    "id": 78,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Key word DENIED. 'I did not take your phone,' said Tom. Tom ___ my phone.",
+    "back": "denied having taken. 'Deny' is followed by -ing or having + past participle. Example answer: Tom denied having taken my phone."
+  },
+  {
+    "id": 79,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Key word WISH. 'It is a pity you did not tell me.' I ___ me.",
+    "back": "wish you had told. Wish plus past perfect expresses regret about the past. Example answer: I wish you had told me."
+  },
+  {
+    "id": 80,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Key word PREVENTED. 'The guards stopped me going into the building.' The guards ___ the building.",
+    "back": "prevented me from entering. 'Prevent' needs 'from' plus -ing. Example answer: The guards prevented me from entering the building."
+  },
+  {
+    "id": 81,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "B2 First Digital: who owns the exam and what is ESIC Madrid?",
+    "back": "Cambridge English owns and sets B2 First. ESIC Madrid is the authorised exam centre that hosts and administers the sitting under Cambridge rules."
+  },
+  {
+    "id": 82,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What Cambridge English Scale score is the threshold for a B2 First certificate?",
+    "back": "160. This is a scaled score, not a raw percentage, so it should not be treated as a 60 percent pass mark."
+  },
+  {
+    "id": 83,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Which B2 First scores earn Grade C, Grade B and Grade A?",
+    "back": "160 to 172 earns Grade C at B2, 173 to 179 earns Grade B at B2, and 180 to 190 earns Grade A reported at C1."
+  },
+  {
+    "id": 84,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long is Reading and Use of English, and how many questions are there?",
+    "back": "It lasts 1 hour 15 minutes and contains 52 questions across seven parts. Plan time by task rather than dividing it equally."
+  },
+  {
+    "id": 85,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long is the B2 First Writing paper?",
+    "back": "It lasts 1 hour 20 minutes. You complete both the compulsory essay and one chosen Part 2 task."
+  },
+  {
+    "id": 86,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is the word range for each B2 First Writing answer?",
+    "back": "Write 140 to 190 words. Enough development matters more than forcing unnecessary sentences to reach the top of the range."
+  },
+  {
+    "id": 87,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in B2 First Listening?",
+    "back": "There are 30 questions across four parts. Each recording is played twice, so use the second hearing to confirm or correct choices."
+  },
+  {
+    "id": 88,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long does B2 First Speaking usually last for a pair?",
+    "back": "About 14 minutes. It is face to face with examiners and another candidate, even when the other papers are digital."
+  },
+  {
+    "id": 89,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What should you check before leaving a digital paper?",
+    "back": "Use the navigation display to find unanswered items, revisit uncertain choices, and confirm typed answers before the timer ends."
+  },
+  {
+    "id": 90,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Do digital B2 First multiple-choice options use answer letters on screen?",
+    "back": "The live digital exam does not display the options as lettered answers. Choose the option itself and use meaning, not a memorised letter."
+  },
+  {
+    "id": 91,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: contend",
+    "back": "to argue that something is true, often against opposition. Example: The first writer contends that cities have become more isolated, a claim the second writer disputes."
+  },
+  {
+    "id": 92,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: concede",
+    "back": "to admit, reluctantly, that something is true. Example: Even critics concede that the policy has reduced waiting times."
+  },
+  {
+    "id": 93,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: refute",
+    "back": "to prove that a statement or theory is wrong, not simply to deny it. Example: The new study refutes the idea that the fossils are fakes."
+  },
+  {
+    "id": 94,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: advocate",
+    "back": "to publicly support a plan or policy. Example: Both writers advocate longer school days, but for very different reasons."
+  },
+  {
+    "id": 95,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: endorse",
+    "back": "to say publicly that you approve of or support something. Example: The second writer endorses the author's view that testing should be reduced."
+  },
+  {
+    "id": 96,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Opinion verb: undermine",
+    "back": "to weaken something gradually, such as confidence or an argument. Example: The writer argues that constant reviews undermine teachers' confidence."
+  },
+  {
+    "id": 97,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Phrase: take issue with",
+    "back": "to disagree strongly with someone or something. Example: The second writer takes issue with the claim that tourism protects local culture."
+  },
+  {
+    "id": 98,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Phrase: lend weight to",
+    "back": "to make an argument seem stronger or more likely. Example: Recent data lend weight to the view that remote work boosts productivity."
+  },
+  {
+    "id": 99,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Academic adjective: sceptical",
+    "back": "doubtful about whether a claim is true or a plan will work. Example: Text B is sceptical about whether self-driving cars will ever be fully safe."
+  },
+  {
+    "id": 100,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Academic adjective: tentative",
+    "back": "not certain or final, offered with caution. Example: The researchers reached only a tentative conclusion and called for further studies."
+  },
+  {
+    "id": 101,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Academic adjective: unequivocal",
+    "back": "expressing one clear meaning, with no doubt. Example: The writer is unequivocal in her support for stricter planning laws."
+  },
+  {
+    "id": 102,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Academic noun: reservations",
+    "back": "doubts or worries about part of a plan or idea. Example: Both writers welcome the scheme, but the second has reservations about its cost."
+  },
+  {
+    "id": 103,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Contrast: assert or imply?",
+    "back": "assert = state something firmly as true; imply = suggest it without saying it directly. Example: The first writer asserts that prices will rise; the second merely implies it."
+  },
+  {
+    "id": 104,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Part 6 strategy: how should you read the four short texts?",
+    "back": "Mark each writer's main opinion and tone first. Then decide where the writers agree or disagree before reading the options."
+  },
+  {
+    "id": 105,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Part 6 strategy: an option uses a strong reporting verb such as 'dismisses'. What do you check?",
+    "back": "Check the strength of the verb against the writer's real tone. 'Dismisses' is much stronger than 'questions', so a mild remark rarely matches it."
+  },
+  {
+    "id": 106,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: Not only ___ she miss the train, but she also lost her bag.",
+    "back": "did. Inversion after 'not only' needs an auxiliary before the subject: 'Not only did she miss the train...'"
+  },
+  {
+    "id": 107,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: Hardly ___ I sat down when the phone rang.",
+    "back": "had. 'Hardly had + subject + past participle ... when' describes one event right after another."
+  },
+  {
+    "id": 108,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: Little ___ he know that the offer would change his life.",
+    "back": "did. A negative adverb such as 'little' at the start forces inversion with an auxiliary: 'Little did he know'."
+  },
+  {
+    "id": 109,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: The harder you work, ___ more you will learn.",
+    "back": "the. 'The + comparative, the + comparative' shows that two things change together."
+  },
+  {
+    "id": 110,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: ___ spite of the heavy rain, the match went ahead.",
+    "back": "In. 'In spite of' is followed by a noun or an -ing form: 'In spite of the rain'."
+  },
+  {
+    "id": 111,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: ___ matter how hard I try, I cannot finish on time.",
+    "back": "No. 'No matter how/what/who' means 'it makes no difference how/what/who'."
+  },
+  {
+    "id": 112,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: She has three sons, all of ___ live abroad.",
+    "back": "whom. After a preposition, a relative clause about people uses 'whom': 'all of whom', 'some of whom'."
+  },
+  {
+    "id": 113,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: I cannot put up ___ his constant rudeness any longer.",
+    "back": "with. 'Put up with' means tolerate: 'I cannot put up with the noise.'"
+  },
+  {
+    "id": 114,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: You may borrow the car ___ long as you return it by ten.",
+    "back": "as. 'As long as' means 'on condition that': 'as long as you are careful'."
+  },
+  {
+    "id": 115,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap (more than one answer is possible): Under no circumstances ___ you open this door.",
+    "back": "should (also: must, can). A negative expression at the start of the sentence needs inversion: 'should you open'."
+  },
+  {
+    "id": 116,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: I wish I ___ studied harder at school.",
+    "back": "had. A wish about the past takes the past perfect: 'I wish I had studied'."
+  },
+  {
+    "id": 117,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: The minister is said ___ been involved in the scandal.",
+    "back": "to. 'Is said to have + past participle' is a passive reporting structure for past events."
+  },
+  {
+    "id": 118,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: He left early so ___ to avoid the traffic.",
+    "back": "as. 'So as to' expresses purpose: 'so as to avoid', 'so as not to be late'."
+  },
+  {
+    "id": 119,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: Some people prefer tea. On the other ___, I always choose coffee.",
+    "back": "hand. 'On the one hand ... on the other hand' contrasts two points."
+  },
+  {
+    "id": 120,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: It was Maria ___ won the prize, not her brother.",
+    "back": "who (also: that). A cleft sentence 'It was + person + who/that' puts focus on one element."
+  },
+  {
+    "id": 121,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: When you plan the budget, you must take everything ___ account.",
+    "back": "into. 'Take into account' means consider: 'take the cost into account'."
+  },
+  {
+    "id": 122,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: There was hardly ___ traffic on the road this morning.",
+    "back": "any. 'Hardly any' means almost none: 'hardly any money, hardly any time'."
+  },
+  {
+    "id": 123,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: ___ of the two proposals appeals to me; both are weak.",
+    "back": "Neither. 'Neither of' refers to two things and has a negative meaning."
+  },
+  {
+    "id": 124,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: I would rather you ___ not tell anyone about this.",
+    "back": "did. After 'would rather' + another subject, use the past simple for present or future: 'I would rather you did not'."
+  },
+  {
+    "id": 125,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: She insisted ___ paying for the whole meal.",
+    "back": "on. 'Insist on' is followed by an -ing form: 'insist on paying'."
+  },
+  {
+    "id": 126,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: ___ to the strike, all trains were cancelled yesterday.",
+    "back": "Owing (also: Due). 'Owing to' and 'due to' introduce a reason and are followed by a noun phrase."
+  },
+  {
+    "id": 127,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: Take a break and make the ___ of your free afternoon.",
+    "back": "most. 'Make the most of' means use something as well as possible."
+  },
+  {
+    "id": 128,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: He looked as ___ he had seen a ghost.",
+    "back": "if (also: though). 'As if' and 'as though' describe how something appears: 'It looks as if it will rain'."
+  },
+  {
+    "id": 129,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Gap: ___ surprised me most was her calm reaction.",
+    "back": "What. A 'what' clause can be the subject: 'What surprised me most was...'"
+  },
+  {
+    "id": 130,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'whereas' do in a sentence, and how is it used?",
+    "back": "It contrasts two facts in one sentence. Example: 'Maya loves cities, whereas her sister prefers the countryside.' 'While' can also be used here."
+  },
+  {
+    "id": 131,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Which relative word shows possession, and how is it used?",
+    "back": "'Whose'. Example: 'She is the author whose novel won the prize.' It replaces his, her, their and is followed by a noun."
+  },
+  {
+    "id": 132,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What is the difference between 'so ... that' and 'such ... that'?",
+    "back": "'So' goes with an adjective or adverb, 'such' with a noun phrase. Examples: 'It was so cold that...'; 'It was such a cold day that...'"
+  },
+  {
+    "id": 133,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'no sooner ... than' express, and what grammar follows 'no sooner'?",
+    "back": "One action happening immediately after another. It needs inversion and the past perfect: 'No sooner had we arrived than it began to rain.'"
+  },
+  {
+    "id": 134,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'unless' mean and what verb form follows it?",
+    "back": "It means 'if ... not'. Example: 'Unless you leave now, you will miss the bus.' Use a present tense, with no extra negative."
+  },
+  {
+    "id": 135,
+    "domain": "reading_part_2_open_cloze",
+    "front": "How does 'in case' differ from 'if'?",
+    "back": "'In case' means as a precaution, before the problem happens: 'Take an umbrella in case it rains.' 'If' gives a condition for a result."
+  },
+  {
+    "id": 136,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'whichever' mean, and where can it be used?",
+    "back": "It means 'any one of a limited choice'. Example: 'Whichever route you take, you will arrive before noon.'"
+  },
+  {
+    "id": 137,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'otherwise' mean as a linker?",
+    "back": "It means 'if not' or 'or else'. Example: 'Book early; otherwise you may not get a seat.'"
+  },
+  {
+    "id": 138,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'given that' mean, and how is it used?",
+    "back": "It means 'considering the fact that'. Example: 'Given that he has no experience, his success is remarkable.'"
+  },
+  {
+    "id": 139,
+    "domain": "reading_part_2_open_cloze",
+    "front": "How is 'whatsoever' used after a negative noun phrase?",
+    "back": "It adds emphasis to 'none' or 'no'. Example: 'There is no evidence whatsoever to support the claim.'"
+  },
+  {
+    "id": 140,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What do 'the former' and 'the latter' refer to?",
+    "back": "The first and the second of two things just mentioned. Example: 'We tried bus and train; the latter was faster.'"
+  },
+  {
+    "id": 141,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'as for' do in a sentence?",
+    "back": "It introduces a new topic or person. Example: 'Tom is happy with the plan. As for Anna, she still has doubts.'"
+  },
+  {
+    "id": 142,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'all but' mean in 'The task is all but finished'?",
+    "back": "It means almost or very nearly. Example: 'The village was all but deserted after the flood.'"
+  },
+  {
+    "id": 143,
+    "domain": "reading_part_2_open_cloze",
+    "front": "What does 'rather than' show when it joins two choices?",
+    "back": "It shows the choice that is preferred or chosen. Example: 'She walked rather than take a taxi.'"
+  },
+  {
+    "id": 144,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'I am looking forward to meet you.' Which gap word is tested?",
+    "back": "'to' is a preposition, so an -ing form follows: 'looking forward to meeting you'. The gap is 'looking forward ___ meeting you'."
+  },
+  {
+    "id": 145,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'Despite of the delay, we arrived on time.'",
+    "back": "Remove 'of': 'Despite the delay' or 'In spite of the delay'. 'Despite' is never followed by 'of'."
+  },
+  {
+    "id": 146,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'There were much people at the concert.'",
+    "back": "'Many people'. Use 'many' with plural countable nouns and 'much' with uncountable nouns: much traffic, many cars."
+  },
+  {
+    "id": 147,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'She is married with a doctor.'",
+    "back": "'Married to a doctor'. The fixed preposition after 'married' is 'to'."
+  },
+  {
+    "id": 148,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'It all depends of the weather.'",
+    "back": "'Depends on the weather'. The fixed preposition after 'depend' is 'on'."
+  },
+  {
+    "id": 149,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'I am used to get up early.'",
+    "back": "'I am used to getting up early.' After 'be used to', use an -ing form because 'to' is a preposition."
+  },
+  {
+    "id": 150,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'We discussed about the plan for hours.'",
+    "back": "'We discussed the plan.' The verb 'discuss' takes no preposition. 'Talk about' does."
+  },
+  {
+    "id": 151,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'He is interested for modern art.'",
+    "back": "'Interested in modern art.' The fixed preposition after 'interested' is 'in'."
+  },
+  {
+    "id": 152,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'If I would know, I would tell you.'",
+    "back": "'If I knew, I would tell you.' Do not use 'would' in the 'if' clause of a second conditional."
+  },
+  {
+    "id": 153,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Fix the error: 'The man which car was stolen called the police.'",
+    "back": "'The man whose car was stolen'. 'Whose' shows possession, and 'which' is not used for people."
+  },
+  {
+    "id": 154,
+    "domain": "reading_part_2_open_cloze",
+    "front": "How many items does Part 2 have, and how many marks is each worth?",
+    "back": "Eight items, one mark each, so eight marks in total."
+  },
+  {
+    "id": 155,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Are contractions accepted in Part 2 answers?",
+    "back": "No. Contractions are not accepted in Part 2 or Part 4. Write 'do not', not 'don't', and check that your word still fits."
+  },
+  {
+    "id": 156,
+    "domain": "reading_part_2_open_cloze",
+    "front": "How long is the Reading and Use of English paper, and how many parts does it have?",
+    "back": "1 hour 15 minutes, with 7 parts and 52 questions in total. Use a pacing plan and leave a short final check."
+  },
+  {
+    "id": 157,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Which Reading and Use of English parts carry one mark per item?",
+    "back": "Parts 1, 2, 3 and 8. Parts 4, 5, 6 and 7 are worth two marks per item."
+  },
+  {
+    "id": 158,
+    "domain": "reading_part_2_open_cloze",
+    "front": "True or false: 'it's' is an acceptable answer in Part 4 if the word count fits.",
+    "back": "False. Contractions are not accepted in Part 2 or Part 4, and in Part 4 the gap must be 2 to 5 words including the key word."
+  },
+  {
+    "id": 159,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Where does open cloze come in the Reading and Use of English paper?",
+    "back": "It is Part 2, straight after the multiple-choice cloze in Part 1. Parts 1 to 3 together have 24 items of one mark each."
+  },
+  {
+    "id": 160,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: what should you do before filling in any gap in Part 2?",
+    "back": "Read the whole text for general meaning first. Then the gaps make sense in context rather than as isolated sentences."
+  },
+  {
+    "id": 161,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: what is the first question to ask about each Part 2 gap?",
+    "back": "Which word class is missing: preposition, auxiliary, pronoun, linker, article or quantifier? Look at the words before and after."
+  },
+  {
+    "id": 162,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: how can you test an answer you have chosen in Part 2?",
+    "back": "Read the sentence aloud in your head with your word in it. Check grammar, meaning and that you wrote one word, correctly spelt."
+  },
+  {
+    "id": 163,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: what should you do if you cannot find the answer to a gap?",
+    "back": "Never leave it blank. Look for a fixed phrase or dependent preposition, then guess the most likely word. A guess may score."
+  },
+  {
+    "id": 164,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: which clues often point to a missing linker?",
+    "back": "Look at the sentence beginning and the meaning of the previous sentence. Contrast, reason, result or addition decides the word."
+  },
+  {
+    "id": 165,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Strategy: how do dependent prepositions help in Part 2?",
+    "back": "Learn verb, adjective and noun patterns together, such as 'rely on', 'capable of', 'in charge of'. Many gaps are exactly these."
+  },
+  {
+    "id": 166,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'disparaging' (writer's tone). What does it mean?",
+    "back": "Showing that you think something has little value. Example: 'He was disparaging about her first novel, calling it forgettable.'"
+  },
+  {
+    "id": 167,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'ambivalent'. What does it mean?",
+    "back": "Having mixed feelings or being unsure. Example: 'She felt ambivalent about leaving, glad of the chance but sad to go.'"
+  },
+  {
+    "id": 168,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'wry'. What does it mean?",
+    "back": "Showing dry, slightly mocking humour. Example: 'He gave a wry smile when the plan failed again.'"
+  },
+  {
+    "id": 169,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'wistful'. What does it mean?",
+    "back": "Sad in a gentle way, longing for the past. Example: 'She looked wistful as she described her old village.'"
+  },
+  {
+    "id": 170,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'begrudging'. What does it mean?",
+    "back": "Given unwillingly or with resentment. Example: 'The critic offered begrudging praise for the film's cinematography.'"
+  },
+  {
+    "id": 171,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'dismissive'. What does it mean?",
+    "back": "Treating something as unimportant or not worth discussing. Example: 'The manager was dismissive of the staff's concerns.'"
+  },
+  {
+    "id": 172,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'apprehensive'. What does it mean?",
+    "back": "Worried that something bad may happen. Example: 'Maya felt apprehensive before the results came out.'"
+  },
+  {
+    "id": 173,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'nonchalant'. What does it mean?",
+    "back": "Calm and showing no worry or interest. Example: 'He seemed nonchalant about the deadline, which annoyed the team.'"
+  },
+  {
+    "id": 174,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'resigned'. What does it mean?",
+    "back": "Accepting something unpleasant because it cannot be changed. Example: 'She sounded resigned to working late again.'"
+  },
+  {
+    "id": 175,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Attitude word: 'candid'. What does it mean?",
+    "back": "Honest and direct, even when the truth is uncomfortable. Example: 'In a candid interview, the director admitted the film had been a mistake.'"
+  },
+  {
+    "id": 176,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Tone word: 'scathing'. What does it mean?",
+    "back": "Severely critical. Example: 'The review was scathing, describing the play as tedious and badly acted.'"
+  },
+  {
+    "id": 177,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Strategy: what should you do first with a Part 5 text?",
+    "back": "Skim the title and the whole text for general meaning. Then read each question and locate the matching part before choosing."
+  },
+  {
+    "id": 178,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Strategy: the questions in Part 5 follow the text. How can you use this?",
+    "back": "Questions usually appear in the same order as the relevant text. Work through them in order and use each answer to find the next."
+  },
+  {
+    "id": 179,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Strategy: how do you answer a question about the writer's attitude?",
+    "back": "Look at the adjectives, adverbs and reporting verbs the writer chooses. Match the tone, not just the topic, with one option."
+  },
+  {
+    "id": 180,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Strategy: what should you do with an option that uses extreme words such as 'always' or 'never'?",
+    "back": "Be suspicious. Check the text carefully, because writers often use softer words such as 'tend to', 'often' or 'rarely'."
+  },
+  {
+    "id": 181,
+    "domain": "reading_part_3_word_formation",
+    "front": "What must a B2 First Part 1 essay discuss?",
+    "back": "Discuss both ideas given in the task and make your opinion clear. Support each main point with a reason or example."
+  },
+  {
+    "id": 182,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "A strong essay introduction should do what?",
+    "back": "Paraphrase the question and show the direction of your answer. It should not copy the task sentence word for word."
+  },
+  {
+    "id": 183,
+    "domain": "reading_part_3_word_formation",
+    "front": "How many main body paragraphs usually work well in a B2 essay?",
+    "back": "Two focused body paragraphs usually work well, one for each required idea. Each should develop one clear point."
+  },
+  {
+    "id": 184,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "What makes an essay conclusion effective?",
+    "back": "It briefly brings the argument together and states the final judgement. It should not introduce a completely new reason."
+  },
+  {
+    "id": 185,
+    "domain": "reading_part_3_word_formation",
+    "front": "How can you improve essay cohesion?",
+    "back": "Use logical links such as however, therefore and for example, but also connect ideas through pronouns and repeated concepts."
+  },
+  {
+    "id": 186,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "What is Communicative Achievement in Writing?",
+    "back": "It means using the right style and conventions for the task and reader. A friendly email and a formal report should not sound the same."
+  },
+  {
+    "id": 187,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Content measure in B2 Writing?",
+    "back": "Content checks whether you answered every required point and stayed relevant. Excellent grammar cannot replace a missing task point."
+  },
+  {
+    "id": 188,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "What does Organisation measure in B2 Writing?",
+    "back": "Organisation checks paragraphing, logical order and linking. The reader should be able to follow the message without effort."
+  },
+  {
+    "id": 189,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Language measure in B2 Writing?",
+    "back": "Language covers range and control of vocabulary and grammar. Accurate everyday English with some variety is better than risky memorised phrases."
+  },
+  {
+    "id": 190,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "How should an article begin?",
+    "back": "Use a clear title and an opening that interests the stated reader. A question, brief situation or direct promise can create interest."
+  },
+  {
+    "id": 191,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should an article ending do?",
+    "back": "Finish with a memorable opinion, recommendation or invitation that matches the purpose and audience."
+  },
+  {
+    "id": 192,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "How should a formal email open?",
+    "back": "Use a suitable greeting and state the reason for writing early. Keep the tone polite, direct and appropriate for the reader."
+  },
+  {
+    "id": 193,
+    "domain": "reading_part_3_word_formation",
+    "front": "How should an informal email sound?",
+    "back": "It may use contractions and friendly expressions, but it still needs clear paragraphs and complete coverage of the task points."
+  },
+  {
+    "id": 194,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "What is the basic structure of a report?",
+    "back": "Use a title and useful headings, describe findings clearly, then give practical recommendations supported by reasons."
+  },
+  {
+    "id": 195,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should a review include besides description?",
+    "back": "Include evaluation and a clear recommendation. Explain why particular features were effective or disappointing."
+  },
+  {
+    "id": 196,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Why is planning for three to five minutes useful?",
+    "back": "Planning prevents missing a task point and gives each paragraph a job. It also leaves more time for clear drafting."
+  },
+  {
+    "id": 197,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should you check for in the final five minutes?",
+    "back": "Check task coverage, paragraphing, verb forms, articles, agreement, spelling and the 140 to 190 word range."
+  },
+  {
+    "id": 198,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "What is a safe way to show vocabulary range?",
+    "back": "Use precise topic words and natural collocations you control. Avoid forcing unusual words whose meaning or grammar is uncertain."
+  },
+  {
+    "id": 199,
+    "domain": "reading_part_3_word_formation",
+    "front": "How can you avoid repeating the same adjective?",
+    "back": "Replace vague words with precise choices that fit the context, such as convenient, disappointing, reliable or memorable."
+  },
+  {
+    "id": 200,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Why should you not memorise a complete model answer?",
+    "back": "The real task will differ. Memorised material can become irrelevant and weaken Content and Communicative Achievement."
+  },
+  {
+    "id": 201,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative noun: ADVANTAGE.",
+    "back": "disadvantage. Dis- reverses meaning. Example: One disadvantage of the plan is its high initial cost."
+  },
+  {
+    "id": 202,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does the prefix mis- add in 'misjudge' and 'misinterpret'?",
+    "back": "It means wrongly or badly, not a simple opposite. Example: Critics misjudged how popular the series would become."
+  },
+  {
+    "id": 203,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative adjective: EXISTENT.",
+    "back": "nonexistent. Non- often means simply 'not' with neutral, formal adjectives. Example: Public transport in the village is virtually nonexistent."
+  },
+  {
+    "id": 204,
+    "domain": "reading_part_3_word_formation",
+    "front": "Which prefix gives the opposite of 'typical' and 'political' (adjectives)?",
+    "back": "a-, giving atypical and apolitical. Example: Such warm weather is atypical for January in this region."
+  },
+  {
+    "id": 205,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative adjective: HONEST.",
+    "back": "dishonest. Example: He was dismissed after the firm found he had been dishonest about his expenses."
+  },
+  {
+    "id": 206,
+    "domain": "reading_part_3_word_formation",
+    "front": "Error-fix: 'Her behaviour was totally imresponsible.'",
+    "back": "irresponsible. Before r the negative prefix is ir-, not im-. Example: It was irresponsible to ignore the safety warning."
+  },
+  {
+    "id": 207,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative adjective: SUFFICIENT.",
+    "back": "insufficient. Example: Insufficient evidence led the prosecution to drop the case."
+  },
+  {
+    "id": 208,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative adjective: SATISFIED.",
+    "back": "dissatisfied. Example: A growing number of customers are dissatisfied with the new booking system."
+  },
+  {
+    "id": 209,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give the negative of REGULAR and RATIONAL.",
+    "back": "irregular and irrational. Both take ir- because they start with r. Example: He has an irrational fear of open water."
+  },
+  {
+    "id": 210,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give the negative of TOLERANT, SECURE and DIRECT.",
+    "back": "intolerant, insecure and indirect. All take in-. Example: Her indirect answer suggested she had not made up her mind."
+  },
+  {
+    "id": 211,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form nouns from AGREE, AWARE and ACTIVE.",
+    "back": "agreement, awareness and activity. Different suffixes for different stems. Example: Awareness of the problem has risen sharply."
+  },
+  {
+    "id": 212,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form adjectives from DANGER, HOPE and EFFECT.",
+    "back": "dangerous, hopeful and effective. Example: The new drug proved highly effective in clinical trials."
+  },
+  {
+    "id": 213,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form adverbs from HAPPY and TRUE.",
+    "back": "happily and truly. Happy changes y to i; true loses its e. Example: She truly believed the project would succeed."
+  },
+  {
+    "id": 214,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form verbs from WIDE, SIMPLE and CRITIC.",
+    "back": "widen, simplify and criticise. Example: The council plans to widen the road to ease congestion."
+  },
+  {
+    "id": 215,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form person nouns from PARTICIPATE and ASSIST.",
+    "back": "participant and assistant. Example: Each participant received a certificate at the end of the course."
+  },
+  {
+    "id": 216,
+    "domain": "reading_part_3_word_formation",
+    "front": "Add -able or -ible: RELY and FLEX.",
+    "back": "reliable and flexible. No firm rule, so learn the common ones. Example: A flexible working pattern suits many parents."
+  },
+  {
+    "id": 217,
+    "domain": "reading_part_3_word_formation",
+    "front": "Spelling: ARGUE plus -ment. What happens to the final e?",
+    "back": "It is dropped: argument. Example: His argument was clear, though few were convinced."
+  },
+  {
+    "id": 218,
+    "domain": "reading_part_3_word_formation",
+    "front": "Spelling: HAPPY plus -ness. What changes?",
+    "back": "y becomes i: happiness. Example: Money alone rarely guarantees lasting happiness."
+  },
+  {
+    "id": 219,
+    "domain": "reading_part_3_word_formation",
+    "front": "Spelling: NOTICE plus -able. Is the e kept?",
+    "back": "Yes: noticeable. The e keeps the c soft. Example: There has been a noticeable improvement in her attendance."
+  },
+  {
+    "id": 220,
+    "domain": "reading_part_3_word_formation",
+    "front": "Spelling: PREFER plus -ence. Is the r doubled?",
+    "back": "No: preference. The stress moves, so no doubling. Example: Candidates with a preference for evening shifts should say so."
+  },
+  {
+    "id": 221,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give the noun and the adjective from DIFFER.",
+    "back": "difference and different. Note the spelling of both. Example: There is a marked difference between the two reports."
+  },
+  {
+    "id": 222,
+    "domain": "reading_part_3_word_formation",
+    "front": "Spelling: REFER plus -ing, -ed and -ence.",
+    "back": "referring and referred double the r, but reference does not. Example: The letter made reference to an earlier complaint."
+  },
+  {
+    "id": 223,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the adverb from PROBABLE.",
+    "back": "probably. Drop -le and add -ly. Example: The match will probably be postponed because of the weather."
+  },
+  {
+    "id": 224,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form a noun and an adjective from DECIDE.",
+    "back": "decision and decisive. The d becomes s. Example: Her decisive intervention saved the negotiations."
+  },
+  {
+    "id": 225,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form noun, adjective and adverb from SUCCEED.",
+    "back": "success, successful and successfully. Watch the double c and double s. Example: The team successfully completed the trial."
+  },
+  {
+    "id": 226,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: ECONOMY. Which adjective means 'cheap to use'?",
+    "back": "economical. Economic means relating to the economy. Example: An economical car makes sense for city driving. Other forms: economist, economise."
+  },
+  {
+    "id": 227,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: IMAGINE. Give the two adjectives and the noun.",
+    "back": "imaginary (not real), imaginative (creative), imagination. Example: The film is bold and highly imaginative."
+  },
+  {
+    "id": 228,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: APPLY. Give the noun for a person, a request and a device.",
+    "back": "applicant, application and appliance. Example: Each applicant must submit an application by Monday."
+  },
+  {
+    "id": 229,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: COMPETE. Give four forms.",
+    "back": "competition, competitor, competitive, competitively. Example: The firm offers competitively priced insurance."
+  },
+  {
+    "id": 230,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: ANALYSE. Give the noun, its plural and the person.",
+    "back": "analysis, analyses, analyst. The adjective is analytical. Example: Her analytical skills impressed the panel."
+  },
+  {
+    "id": 231,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: VARY. Give four related words.",
+    "back": "variety, variation, variable, various. Example: There is considerable variation in test results between regions."
+  },
+  {
+    "id": 232,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: PRODUCE. Give the thing, the process and the quality.",
+    "back": "product, production and productivity. Example: Productivity fell after the factory changed its shift pattern."
+  },
+  {
+    "id": 233,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from CHOOSE. What changes?",
+    "back": "choice. The vowel and final consonant change. Example: Students have a wide choice of optional modules."
+  },
+  {
+    "id": 234,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form a verb and a noun from STRONG.",
+    "back": "strengthen and strength. Example: Regular exercise will strengthen the muscles around the knee."
+  },
+  {
+    "id": 235,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form a noun and a verb from BROAD.",
+    "back": "breadth and broaden. Example: Travel can broaden your horizons and deepen your tolerance."
+  },
+  {
+    "id": 236,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form a noun and a verb from HIGH.",
+    "back": "height and heighten. Example: The incident heightened tensions in the region."
+  },
+  {
+    "id": 237,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: ABLE. Give a noun, a negative noun and a verb.",
+    "back": "ability, inability and enable. Example: Her inability to delegate slowed the whole team."
+  },
+  {
+    "id": 238,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: EMPLOY. Give the two people and the state of having work.",
+    "back": "employer, employee and employment. Negative: unemployment. Example: Employment figures rose for the third month."
+  },
+  {
+    "id": 239,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: ENVIRONMENT. Give an adjective and a person.",
+    "back": "environmental and environmentalist. Adverb: environmentally. Example: The company has an environmentally responsible policy."
+  },
+  {
+    "id": 240,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: PERSUADE. Give a noun and an adjective.",
+    "back": "persuasion and persuasive. Example: She made a persuasive case for extending the deadline."
+  },
+  {
+    "id": 241,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: SIGNIFICANT. Give the negative adjective and adverb.",
+    "back": "insignificant and significantly. Example: The results improved significantly after the change of method."
+  },
+  {
+    "id": 242,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word family: BEHAVE. Give the noun in British spelling.",
+    "back": "behaviour. Related: behavioural, misbehave. Example: Behavioural changes may signal a health problem."
+  },
+  {
+    "id": 243,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form noun and adjective from DECEIVE. What changes?",
+    "back": "deception and deceptive. The v becomes p. Example: First impressions can be deceptive."
+  },
+  {
+    "id": 244,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from ASSUME. What is added?",
+    "back": "assumption. The letter p is added. Example: Do not make assumptions about what customers want."
+  },
+  {
+    "id": 245,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from PRONOUNCE. What is dropped?",
+    "back": "pronunciation. The o of the stem disappears. Example: Her pronunciation of French was almost faultless."
+  },
+  {
+    "id": 246,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from MAINTAIN.",
+    "back": "maintenance. The vowels in the stem change. Example: Regular maintenance prevents costly breakdowns."
+  },
+  {
+    "id": 247,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from ADMIT. What happens to the t?",
+    "back": "admission. The t becomes ss. Example: Free admission applies to children under five."
+  },
+  {
+    "id": 248,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form noun and adjective from REPEAT.",
+    "back": "repetition and repetitive. Example: The work was tiring and repetitive, so turnover was high."
+  },
+  {
+    "id": 249,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form noun and adjective from DESCRIBE.",
+    "back": "description and descriptive. Negative: indescribable. Example: The brochure gives a vivid description of the island."
+  },
+  {
+    "id": 250,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from SOLVE. What changes?",
+    "back": "solution. The v changes to ut. Example: There is no simple solution to the housing shortage."
+  },
+  {
+    "id": 251,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from BELIEVE.",
+    "back": "belief. The v becomes f. Example: It is a widely held belief that sleep aids memory."
+  },
+  {
+    "id": 252,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun from SPEAK.",
+    "back": "speech. The vowel and ending change. Person: speaker. Example: The minister's speech was met with applause."
+  },
+  {
+    "id": 253,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form noun and adjective from EXPLODE.",
+    "back": "explosion and explosive. Example: The situation in the town remained explosive."
+  },
+  {
+    "id": 254,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3 strategy: what should you decide first?",
+    "back": "The word class needed (noun, adjective, adverb or verb), from the grammar around the gap. Then choose the affix. After 'a' and before a noun, you need an adjective."
+  },
+  {
+    "id": 255,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3 strategy: when should you suspect a negative form?",
+    "back": "When the sentence meaning contradicts the stem, or signals like 'despite', 'hardly' or 'however' appear. Reread the whole sentence before choosing un-, in-, dis- or -less."
+  },
+  {
+    "id": 256,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3 strategy: how do you decide between singular and plural?",
+    "back": "Check determiners and verbs. 'Several' or 'many' needs a plural noun, for example several DISCOVER becomes discoveries."
+  },
+  {
+    "id": 257,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3 strategy: how careful must spelling be?",
+    "back": "Very. A misspelt word will not earn the mark, so check doubled letters, dropped e and y to i before you write."
+  },
+  {
+    "id": 258,
+    "domain": "reading_part_3_word_formation",
+    "front": "How many items are in Reading and Use of English Part 3, and what are they worth?",
+    "back": "Eight items, one mark each. You change the given stem word to fit each gap."
+  },
+  {
+    "id": 259,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3 strategy: can one gap need more than one change?",
+    "back": "Yes. You may need a prefix and a suffix together, for example PREDICT becoming unpredictability, with a negative plus a noun ending."
+  },
+  {
+    "id": 260,
+    "domain": "reading_part_3_word_formation",
+    "front": "Part 3: stem COMPARE. Which form fits 'a ___ study of two teaching methods'?",
+    "back": "comparative. It describes a study that compares. Example: A comparative study found no difference in results."
+  },
+  {
+    "id": 261,
+    "domain": "reading_part_3_word_formation",
+    "front": "Error-fix: 'The company's succesful launch pleased investors.'",
+    "back": "successful. Success has a double c and a double s. Example: The company's successful launch pleased investors."
+  },
+  {
+    "id": 262,
+    "domain": "reading_part_3_word_formation",
+    "front": "Error-fix: 'It was a very enjoyble evening.'",
+    "back": "enjoyable. Enjoy keeps its y and takes -able. Example: It was a very enjoyable evening for everyone."
+  },
+  {
+    "id": 263,
+    "domain": "reading_part_3_word_formation",
+    "front": "Error-fix: 'We were completly unaware of the risks.'",
+    "back": "completely. The e of complete is kept before -ly. Example: We were completely unaware of the risks."
+  },
+  {
+    "id": 264,
+    "domain": "reading_part_3_word_formation",
+    "front": "Error-fix: 'Her knowlege of the subject is impressive.'",
+    "back": "knowledge. Include the d. Example: Her knowledge of the subject is impressive."
+  },
+  {
+    "id": 265,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give the person nouns from INVEST and SAIL.",
+    "back": "investor and sailor. Both end in -or. Example: A private investor funded the expedition."
+  },
+  {
+    "id": 266,
+    "domain": "reading_part_3_word_formation",
+    "front": "Which fits: historic or historical? 'A ___ novel set in 1850.'",
+    "back": "historical. Historical means connected with the past. Historic means important in history. Example: It was a historic victory for the club."
+  },
+  {
+    "id": 267,
+    "domain": "reading_part_3_word_formation",
+    "front": "Which fits: sensible or sensitive? 'He is very ___ about his weight.'",
+    "back": "sensitive, meaning easily upset. Sensible means practical and reasonable. Example: It is sensible to book early."
+  },
+  {
+    "id": 268,
+    "domain": "reading_part_3_word_formation",
+    "front": "Which fits: childish or childlike? 'Stop being so ___.'",
+    "back": "childish, which is negative and means immature. Childlike is positive and means innocent. Example: Her childlike wonder was charming."
+  },
+  {
+    "id": 269,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make adjectives with -less from HARM and EFFORT.",
+    "back": "harmless and effortless. Example: She made the difficult climb look effortless."
+  },
+  {
+    "id": 270,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make adjectives from ATTRACT and COURAGE.",
+    "back": "attractive and courageous. The e of courage is kept before -ous. Example: A courageous decision won her respect."
+  },
+  {
+    "id": 271,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make nouns with -ship and -hood from FRIEND and CHILD.",
+    "back": "friendship and childhood. Another: partnership. Example: Their friendship survived years of separation."
+  },
+  {
+    "id": 272,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form adjectives from FASHION and ADDICT.",
+    "back": "fashionable and addictive. Example: Social media can be highly addictive for teenagers."
+  },
+  {
+    "id": 273,
+    "domain": "reading_part_3_word_formation",
+    "front": "Form the noun and the person noun from SURVIVE.",
+    "back": "survival and survivor. Example: Survival rates have improved over the past decade."
+  },
+  {
+    "id": 274,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make the negative of LIKELY and POPULAR.",
+    "back": "unlikely and unpopular. Example: The unpopular reform was withdrawn within a month."
+  },
+  {
+    "id": 275,
+    "domain": "reading_part_3_word_formation",
+    "front": "Make verbs with en- from LARGE and RICH.",
+    "back": "enlarge and enrich. Example: Reading widely will enrich your vocabulary."
+  },
+  {
+    "id": 276,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Reading Part 6: how many gaps and how many marks is each worth?",
+    "back": "Six gaps, two marks each. Choose from seven sentences, one of which does not fit anywhere."
+  },
+  {
+    "id": 277,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6 strategy: what do you do before looking at the sentences?",
+    "back": "Read the whole base text for the main line of argument and underline clues before and after each gap."
+  },
+  {
+    "id": 278,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6: the sentence after a gap begins 'This decision'. What do you look for before the gap?",
+    "back": "A sentence ending with a decision or choice being made. 'This' points back to a specific event."
+  },
+  {
+    "id": 279,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6 clue: 'such a result' opens a sentence. What must come before?",
+    "back": "A sentence that describes a result. 'Such' refers back to something already described."
+  },
+  {
+    "id": 280,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Contrast linkers that start a sentence: what do they signal?",
+    "back": "However, nevertheless, even so and yet show contrast with the previous sentence. Look for a gap where an opposing idea follows."
+  },
+  {
+    "id": 281,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Which linkers add a further point in a gapped text?",
+    "back": "Moreover, furthermore and in addition. The sentence before should already make a similar point."
+  },
+  {
+    "id": 282,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Which linkers signal result?",
+    "back": "Consequently, as a result and hence. The sentence before should state the cause."
+  },
+  {
+    "id": 283,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Time markers in Part 6: name four.",
+    "back": "Subsequently, meanwhile, previously and by then. Match the time frame to the sentences on either side."
+  },
+  {
+    "id": 284,
+    "domain": "reading_part_6_gapped_text",
+    "front": "What does 'do so' replace in 'She refused to do so'?",
+    "back": "A verb phrase from the previous sentence. Find the action it refers to to locate the gap."
+  },
+  {
+    "id": 285,
+    "domain": "reading_part_6_gapped_text",
+    "front": "What do 'the former' and 'the latter' point to?",
+    "back": "Two things named earlier: the first and the second. A sentence using them must follow one that names both."
+  },
+  {
+    "id": 286,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Ellipsis: 'Some agreed; others did not.' What is missing?",
+    "back": "The words 'agreed' or 'did not agree' are left out. Ellipsis links a sentence to earlier text that supplies the missing words."
+  },
+  {
+    "id": 287,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Lexical chains: how can repeated vocabulary help in Part 6?",
+    "back": "Synonyms and related words (budget, spending, costs) link sentences. Match the chain at the end of one sentence to the start of the next."
+  },
+  {
+    "id": 288,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6 trap: the extra sentence. How does it usually tempt you?",
+    "back": "It shares the topic or vocabulary but gives the wrong time, person or detail. Check logical sequence, not just topic."
+  },
+  {
+    "id": 289,
+    "domain": "reading_part_6_gapped_text",
+    "front": "A text names 'Dr Elena Marsh' first, then 'Marsh' later. How can names guide you?",
+    "back": "Full names usually appear on first mention. A sentence using only the surname probably comes after the full name has appeared."
+  },
+  {
+    "id": 290,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Nominalisation: 'They decided to leave.' Which phrase could refer back to this?",
+    "back": "'The decision' or 'this move'. A noun phrase can summarise an earlier verb idea, which links two sentences."
+  },
+  {
+    "id": 291,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6: why check tenses on either side of a gap?",
+    "back": "A past narrative cannot suddenly jump to a present generalisation without a link. Tense shifts can confirm or rule out a sentence."
+  },
+  {
+    "id": 292,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Part 6 strategy: in what order should you tackle the gaps?",
+    "back": "Do the easiest first. Cross out sentences you use, which narrows the choice for the harder gaps."
+  },
+  {
+    "id": 293,
+    "domain": "reading_part_6_gapped_text",
+    "front": "What should you do once all six gaps are filled?",
+    "back": "Reread the whole text in order. If it flows logically, with no repeated or missing ideas, your answers are probably right."
+  },
+  {
+    "id": 294,
+    "domain": "reading_part_6_gapped_text",
+    "front": "'Here is why.' What does this kind of phrase do?",
+    "back": "It looks forward. The next sentence must give the explanation, so use it to find the matching sentence after the gap."
+  },
+  {
+    "id": 295,
+    "domain": "reading_part_6_gapped_text",
+    "front": "A sentence begins with 'That is absolutely right,' said Ruth. What does it need?",
+    "back": "A preceding statement or question to which Ruth is responding. Dialogue and quotes depend on a previous claim."
+  },
+  {
+    "id": 296,
+    "domain": "reading_part_6_gapped_text",
+    "front": "A sentence before a gap ends with a question. What follows?",
+    "back": "Usually an answer or an explanation. Look for a sentence that begins by addressing the question directly."
+  },
+  {
+    "id": 297,
+    "domain": "reading_part_6_gapped_text",
+    "front": "What does 'Admittedly' signal?",
+    "back": "A concession, usually followed by 'but' or 'yet'. The text accepts a point before contradicting it, so the sentences on either side matter."
+  },
+  {
+    "id": 298,
+    "domain": "reading_part_6_gapped_text",
+    "front": "'Not only did she win' requires what to complete the pattern?",
+    "back": "A second part with 'but also' or equivalent. Parallel structures can bridge a gap between two sentences."
+  },
+  {
+    "id": 299,
+    "domain": "reading_part_6_gapped_text",
+    "front": "Contrast: 'Despite this' versus 'Because of this'. Which shows result?",
+    "back": "'Because of this' shows result. 'Despite this' shows contrast. Pick the one that fits the logic before the gap."
+  },
+  {
+    "id": 300,
+    "domain": "reading_part_6_gapped_text",
+    "front": "How should you treat pronouns such as 'they' and 'it' at the start of a sentence?",
+    "back": "Check they have a clear antecedent in the sentence above. If the noun is not there, that sentence does not fit."
+  },
+  {
+    "id": 301,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What is the best length for a Speaking Part 1 answer?",
+    "back": "Give a direct answer plus one reason or detail. A short developed response sounds natural without becoming a memorised speech."
+  },
+  {
+    "id": 302,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What should you do in the first seconds of Speaking Part 2?",
+    "back": "Identify the common theme, then begin comparing the two photographs while answering the examiner question."
+  },
+  {
+    "id": 303,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Is Speaking Part 2 mainly a picture-description task?",
+    "back": "No. Compare the pictures and speculate in relation to the question. Do not spend the whole minute listing visible objects."
+  },
+  {
+    "id": 304,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Useful language for careful speculation?",
+    "back": "Use phrases such as might be, could be, seems to be and perhaps. They show that you are interpreting rather than claiming certainty."
+  },
+  {
+    "id": 305,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What should you do when the examiner stops your long turn?",
+    "back": "Stop promptly and calmly. Being stopped at the time limit is normal and does not mean the answer was poor."
+  },
+  {
+    "id": 306,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What is the aim of Speaking Part 3?",
+    "back": "Develop a real discussion with your partner, consider the prompts and work toward the decision requested by the examiner."
+  },
+  {
+    "id": 307,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "How can you invite your partner into Part 3?",
+    "back": "Ask a genuine question such as What do you think about this one? Then listen and respond to the answer."
+  },
+  {
+    "id": 308,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "How can you disagree politely in Speaking?",
+    "back": "Acknowledge the idea before giving your view: I see your point, but I think the main problem would be cost."
+  },
+  {
+    "id": 309,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What matters more in Part 3, agreement or interaction?",
+    "back": "Interaction matters more. You may disagree, but you should build on ideas, share the floor and try to complete the task together."
+  },
+  {
+    "id": 310,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What should you do if your partner speaks too much?",
+    "back": "Enter politely with a linking phrase, respond to the current idea and ask to consider another prompt. Avoid sounding confrontational."
+  },
+  {
+    "id": 311,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What should you do if your partner says very little?",
+    "back": "Invite them with a clear question, give them time to answer, and then connect their idea to the discussion."
+  },
+  {
+    "id": 312,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What does Discourse Management assess?",
+    "back": "It assesses whether you produce relevant stretches of speech that are logically organised and easy to follow."
+  },
+  {
+    "id": 313,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What does Interactive Communication assess?",
+    "back": "It assesses how well you initiate, respond, develop ideas and keep the shared discussion moving."
+  },
+  {
+    "id": 314,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What does Pronunciation assess?",
+    "back": "It assesses intelligibility through sounds, stress, rhythm and intonation. A native accent is not required."
+  },
+  {
+    "id": 315,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What does Grammar and Vocabulary assess in Speaking?",
+    "back": "It assesses range, appropriacy and control. Correct communication with some variety is more useful than forced complexity."
+  },
+  {
+    "id": 316,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "How can you gain thinking time naturally?",
+    "back": "Use a brief phrase such as That is an interesting question, then begin answering. Do not fill the pause with a long memorised introduction."
+  },
+  {
+    "id": 317,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "What should you do after making a Speaking mistake?",
+    "back": "Correct it briefly if the fix is clear, then continue. Repeatedly restarting a sentence damages fluency more than a small slip."
+  },
+  {
+    "id": 318,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "How can you make Part 4 answers stronger?",
+    "back": "State a view, explain why, and add an example or consequence. Also respond to ideas raised by your partner."
+  },
+  {
+    "id": 319,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Should you address your partner or the examiner in the collaborative task?",
+    "back": "Address your partner during the discussion. The examiner sets the task but does not join the conversation."
+  },
+  {
+    "id": 320,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What is the best preparation for natural Speaking answers?",
+    "back": "Practise responding to varied prompts with reasons and examples. Learn flexible language, not complete scripts."
+  },
+  {
+    "id": 321,
+    "domain": "reading_part_7_multiple_matching",
+    "front": "Scanning in Part 7: what do you look for?",
+    "back": "Names, numbers, capital letters and specific nouns. These help you find the right section quickly."
+  },
+  {
+    "id": 322,
+    "domain": "reading_part_7_multiple_matching",
+    "front": "Two sections seem to match one statement. What now?",
+    "back": "Find which gives every detail in the statement. Mark the best, move on and return if you have time."
+  },
+  {
+    "id": 323,
+    "domain": "reading_part_7_multiple_matching",
+    "front": "Error-fix: 'I matched because the word budget appeared in both.'",
+    "back": "Wrong approach. Match the meaning of the whole idea, not one word. The right section may use different words entirely."
+  },
+  {
+    "id": 324,
+    "domain": "reading_part_7_multiple_matching",
+    "front": "How should you treat opinions and attitudes in Part 7?",
+    "back": "Look for evaluative words such as reluctant, relieved or sceptical. Statements about feeling usually match a writer's tone."
+  },
+  {
+    "id": 325,
+    "domain": "reading_part_7_multiple_matching",
+    "front": "What is the best way to deal with a statement you cannot place?",
+    "back": "Leave it, finish the rest and return. Eliminating sections already used can reveal the answer."
+  },
+  {
+    "id": 326,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I regret not going.' Begin: I wish ...",
+    "back": "I wish I had gone. Wish plus past perfect expresses regret about the past. 'Had gone' is two words, so add more only if the sentence needs it."
+  },
+  {
+    "id": 327,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It annoys me that he leaves the door open.' Begin: I wish ...",
+    "back": "I wish he would stop leaving the door open. Wish plus would expresses annoyance about a present habit. Never use 'would' for a wish about yourself."
+  },
+  {
+    "id": 328,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I am sorry I did not study harder.' Begin: If only ...",
+    "back": "If only I had studied harder. 'If only' plus past perfect expresses regret, exactly like 'I wish'. The sentence is a full clause, so it needs a subject and 'had'."
+  },
+  {
+    "id": 329,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Please do not tell anyone.' Use PREFER. Complete: I would ___ anyone.",
+    "back": "prefer you not to tell. 'Would prefer' takes an object plus not plus to-infinitive. The five-word answer includes the unchanged key word."
+  },
+  {
+    "id": 330,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It is time we left.' Complete: It is high time we ___ (LEAVE)",
+    "back": "It is high time we left. After 'it is time' or 'high time' use the past simple, which has present meaning. Do not write 'we leave' or 'we should to leave'."
+  },
+  {
+    "id": 331,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'You should take a coat.' Use: BETTER. Gap: You ___ a coat.",
+    "back": "You had better take a coat. 'Had better' is followed by the bare infinitive. The contraction 'you'd better' is not accepted in Part 4, so write 'had' in full."
+  },
+  {
+    "id": 332,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I have never seen such a mess.' Begin: Never ...",
+    "back": "Never have I seen such a mess. A negative adverb at the start forces inversion: auxiliary, then subject. Use 'have I seen', not 'I have seen'."
+  },
+  {
+    "id": 333,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'As soon as she sat down, the phone rang.' Begin: No sooner ...",
+    "back": "No sooner had she sat down than the phone rang. 'No sooner' takes past perfect plus 'than'. The matching form is 'hardly ... when', never 'hardly ... than'."
+  },
+  {
+    "id": 334,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He not only lied, he also stole.' Begin: Not only ...",
+    "back": "Not only did he lie, but he also stole. After 'not only' at the start, invert with the auxiliary 'did'. The second clause is normal word order."
+  },
+  {
+    "id": 335,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'You must not open this door in any circumstances.' Begin: Under no ...",
+    "back": "Under no circumstances must this door be opened. Negative phrases such as 'under no circumstances' and 'on no account' trigger inversion. A passive is a natural fit here."
+  },
+  {
+    "id": 336,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'We only realised the danger when it was too late.' Begin: Only when ...",
+    "back": "Only when it was too late did we realise the danger. After 'only when' the inversion belongs in the main clause, not in the 'only when' clause."
+  },
+  {
+    "id": 337,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'She rarely complains.' Begin: Rarely ...",
+    "back": "Rarely does she complain. With a present simple verb, inversion needs 'do', 'does' or 'did'. Do not leave the verb as 'complains' after the inversion."
+  },
+  {
+    "id": 338,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He had no idea that the police were watching.' Begin: Little ...",
+    "back": "Little did he know that the police were watching. 'Little' used as a negative adverb at the start is followed by 'did' and the bare infinitive."
+  },
+  {
+    "id": 339,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'We did not arrive until midnight.' Begin: Not until ...",
+    "back": "Not until midnight did we arrive. 'Not until' at the start triggers inversion in the main clause. The pattern is 'Not until X did subject verb'."
+  },
+  {
+    "id": 340,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'If I had known, I would have helped.' Begin: Had ...",
+    "back": "Had I known, I would have helped. Dropping 'if' and inverting 'had' and the subject gives a formal third conditional. The same trick works with 'were' and 'should'."
+  },
+  {
+    "id": 341,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'If you need help, call me.' Begin: Should ...",
+    "back": "Should you need help, call me. 'Should' plus subject plus bare infinitive replaces 'if' in a formal first conditional. Do not add 'if' as well."
+  },
+  {
+    "id": 342,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'If I were you, I would apologise.' Begin: Were ...",
+    "back": "Were I you, I would apologise. 'Were' plus subject replaces 'if' in a second conditional. Keep 'were' even for I, he and she in this fixed formal pattern."
+  },
+  {
+    "id": 343,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'We will go out if it does not rain.' Use: UNLESS.",
+    "back": "We will go out unless it rains. 'Unless' already contains the negative meaning, so the verb after it is positive. Writing 'unless it does not rain' is a common error."
+  },
+  {
+    "id": 344,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'You can borrow it if you promise to return it.' Use: PROVIDED.",
+    "back": "You can borrow it provided that you promise to return it. 'Provided', 'providing' and 'as long as' all mean 'only if'. They take a present tense for future meaning."
+  },
+  {
+    "id": 345,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Without your help, I would have failed.' Begin: But for ...",
+    "back": "But for your help, I would have failed. 'But for' is followed by a noun phrase, not a clause. The result clause uses 'would have' for a past unreal situation."
+  },
+  {
+    "id": 346,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'If it had not been for the rain, we would have won.' Use: HAD IT NOT BEEN",
+    "back": "Had it not been for the rain, we would have won. This formal inverted conditional keeps 'it' and 'not'. It is a typical Part 4 test of the third conditional."
+  },
+  {
+    "id": 347,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'People say he is rich.' Begin: He is ...",
+    "back": "He is said to be rich. Say, think, believe and report can use 'subject plus passive plus to-infinitive'. For earlier time use 'to have been', as in 'is said to have been rich'."
+  },
+  {
+    "id": 348,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'They think she left the country last year.' Begin: She is ...",
+    "back": "She is thought to have left the country last year. The perfect infinitive 'to have left' shows the action came before the thinking. Do not use 'to leave' here."
+  },
+  {
+    "id": 349,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It is reported that the minister has resigned.' Use: REPORTEDLY",
+    "back": "The minister has reportedly resigned. 'Reportedly' is an adverb and sits before the main verb or after the auxiliary. Do not write 'reportedly that' as a clause opener."
+  },
+  {
+    "id": 350,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Someone broke into the shop last night.' Begin: The shop ...",
+    "back": "The shop was broken into last night. A phrasal verb stays together in the passive, so keep 'into' after 'broken'. The agent 'someone' is dropped because it is unknown."
+  },
+  {
+    "id": 351,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'They made him wait for an hour.' Begin: He ...",
+    "back": "He was made to wait for an hour. After 'make' the active uses a bare infinitive, but the passive needs 'to'. The same applies to 'see' and 'hear' in the passive."
+  },
+  {
+    "id": 352,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The mechanic repaired my car.' Use: HAD. Begin: I ...",
+    "back": "I had my car repaired. Causative 'have' takes object plus past participle for something done by someone else. The mechanic can be added with 'by' but is not needed."
+  },
+  {
+    "id": 353,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Somebody stole my wallet.' Use: HAD. Begin: I ...",
+    "back": "I had my wallet stolen. Causative 'have' can describe an unpleasant event that happens to you, not only a service you arrange. The structure is identical."
+  },
+  {
+    "id": 354,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Our neighbour will paint the fence for us.' Use: GET. Begin: We ...",
+    "back": "We are going to get the fence painted. 'Get' plus object plus past participle is the informal causative. Keep the key word unchanged and do not shift it to 'getting' unless it is the given form."
+  },
+  {
+    "id": 355,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The washing machine needs to be repaired.' Use: NEEDS. Gap: The washing machine ___ .",
+    "back": "The washing machine needs repairing. After 'need' with a passive meaning use the -ing form. 'Needs to be repaired' also works, but the gap length may decide which one is possible."
+  },
+  {
+    "id": 356,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He said, 'I did not break the window.'' Use: DENIED.",
+    "back": "He denied breaking the window. 'Deny' is followed by an -ing form, not by 'that I did not'. The negative meaning is already inside the verb, so do not add 'not'."
+  },
+  {
+    "id": 357,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He said, 'I took the money.'' Use: ADMITTED.",
+    "back": "He admitted taking the money. 'Admit' takes an -ing form or 'that' clause. Use the -ing form when the gap is short, and keep the same subject throughout."
+  },
+  {
+    "id": 358,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'You stole my idea,' she said to him. Use: ACCUSED.",
+    "back": "She accused him of stealing her idea. 'Accuse' follows the pattern 'accuse someone of plus -ing'. Remember to change 'my' to 'her' in reported speech."
+  },
+  {
+    "id": 359,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: '\"I am sorry I forgot your birthday,\" he told her.' Use: APOLOGISED.",
+    "back": "He apologised for forgetting her birthday. 'Apologise' is followed by 'for' plus -ing. Do not write 'apologised to forget' or 'apologised that he forgot' in this structure."
+  },
+  {
+    "id": 360,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Do not touch the wires,' she told us. Use: WARNED.",
+    "back": "She warned us not to touch the wires. 'Warn' takes object plus (not) to-infinitive. 'Warn us against touching' is another correct form, but check the gap length."
+  },
+  {
+    "id": 361,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Why not try the new cafe?' said Tom. Use: SUGGESTED.",
+    "back": "Tom suggested trying the new cafe. 'Suggest' is followed by -ing or 'that someone should'. Never write 'suggested me to try'. That pattern does not exist in English."
+  },
+  {
+    "id": 362,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I will pay the bill,' said Jo. Use: INSISTED.",
+    "back": "Jo insisted on paying the bill. 'Insist' needs the preposition 'on' before -ing. Learn it with 'persist in' and 'rely on' as a verb plus fixed preposition."
+  },
+  {
+    "id": 363,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Remember to lock the door,' she said. Use: REMINDED.",
+    "back": "She reminded me to lock the door. 'Remind' takes object plus to-infinitive. Remember to keep the object pronoun, because 'reminded to lock' without an object is wrong."
+  },
+  {
+    "id": 364,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'You ought to see a doctor,' he said. Use: ADVISED.",
+    "back": "He advised me to see a doctor. 'Advise' takes object plus to-infinitive, but the noun 'advice' is uncountable. Do not write 'advised to me'."
+  },
+  {
+    "id": 365,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'This puzzle is easier than that one.' Use: AS. Begin: That puzzle ...",
+    "back": "That puzzle is not as easy as this one. Reverse the comparison when you change from 'easier than' to 'not as ... as'. Keep the adjective in its base form."
+  },
+  {
+    "id": 366,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'As you practise more, you improve.' Begin: The more ...",
+    "back": "The more you practise, the more you improve. Double comparatives use 'the' twice, and the comparative stays at the start of each clause. Do not add 'than'."
+  },
+  {
+    "id": 367,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'My house is a lot bigger than yours.' Use: FAR.",
+    "back": "My house is far bigger than yours. 'Far', 'much' and 'a lot' modify comparatives. Do not use 'very' with a comparative. Say 'much bigger', not 'very bigger'."
+  },
+  {
+    "id": 368,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Her flat costs two times what mine does.' Use: TWICE.",
+    "back": "Her flat costs twice as much as mine. Use 'twice as ... as' for multiples, not 'twice more than'. This is a common error, so check the order carefully."
+  },
+  {
+    "id": 369,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Ana is cleverer than any other student in the class.' Use: BY.",
+    "back": "Ana is by far the cleverest student in the class. 'By far' reinforces a superlative. Put it before 'the' and the superlative, never after the adjective."
+  },
+  {
+    "id": 370,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The film was so boring that we left.' Begin: It was such ...",
+    "back": "It was such a boring film that we left. 'Such' is followed by an article and noun, while 'so' takes an adjective on its own. Use 'such a' with a singular noun."
+  },
+  {
+    "id": 371,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The case was too heavy for him to lift.' Use: ENOUGH.",
+    "back": "The case was not light enough for him to lift. 'Too' and 'enough' give opposite structures. 'Enough' follows the adjective, so write 'light enough', not 'enough light'."
+  },
+  {
+    "id": 372,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'We had no choice but to leave.' Use: OPTION.",
+    "back": "We had no option but to leave. 'No option but' and 'no choice but' are followed by a to-infinitive. The key word replaces 'choice'. Do not add 'than' or 'to leave out'."
+  },
+  {
+    "id": 373,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It is not worth complaining about the food.' Use: POINT.",
+    "back": "There is no point in complaining about the food. 'No point' and 'no use' are followed by 'in' plus -ing. Without the preposition the sentence is wrong."
+  },
+  {
+    "id": 374,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I cannot stop laughing at him.' Use: HELP.",
+    "back": "I cannot help laughing at him. 'Cannot help' plus -ing means you cannot stop yourself. Note it takes no preposition. 'Can't' is not accepted, so write 'cannot' in full."
+  },
+  {
+    "id": 375,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It was a surprise to nobody that she won.' Use: SURPRISE.",
+    "back": "It came as no surprise that she won. 'Come as a surprise' is a fixed collocation. Keep 'surprise' in its given form and do not change the key word to 'surprised'."
+  },
+  {
+    "id": 376,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The manager considered the staff's feelings before deciding.' Use: ACCOUNT.",
+    "back": "The manager took the staff's feelings into account before deciding. 'Take into account' means consider. 'Account' must stay in singular form and unchanged."
+  },
+  {
+    "id": 377,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'She uses every chance to practise her French.' Use: ADVANTAGE.",
+    "back": "She takes advantage of every chance to practise her French. 'Take advantage of' is followed by a noun or -ing. The key word must not be changed, so no 'advantages'."
+  },
+  {
+    "id": 378,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The match was cancelled because of the weather.' Use: ACCOUNT.",
+    "back": "The match was cancelled on account of the weather. 'On account of' means because of. It sits with 'owing to' and 'due to' as formal reason markers."
+  },
+  {
+    "id": 379,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'They climbed even though the weather was dreadful.' Use: SPITE.",
+    "back": "They climbed in spite of the dreadful weather. 'In spite of' is followed by a noun or -ing, not a clause. Only 'in spite of the fact that' takes a clause."
+  },
+  {
+    "id": 380,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He took the job whether or not he liked it.' Use: REGARDLESS.",
+    "back": "He took the job regardless of whether he liked it. 'Regardless of' is followed by a noun, a pronoun or a 'whether' clause. Do not write 'regardless that'."
+  },
+  {
+    "id": 381,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'She did not tell him in case he got angry.' Use: FEAR.",
+    "back": "She did not tell him for fear of making him angry. 'For fear of' is followed by -ing or a noun. The key word stays unchanged and 'fear' is uncountable here."
+  },
+  {
+    "id": 382,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I accept that I may seem rude, but I must say no.' Use: RISK.",
+    "back": "At the risk of seeming rude, I must say no. 'At the risk of' is followed by -ing or a noun. It signals that the speaker knows the statement may be unwelcome."
+  },
+  {
+    "id": 383,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The firm is changing its policy in order to attract younger customers.' Use: VIEW.",
+    "back": "The firm is changing its policy with a view to attracting younger customers. 'With a view to' takes -ing because 'to' is a preposition here, not part of an infinitive."
+  },
+  {
+    "id": 384,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I am not accustomed to getting up early.' Use: USED.",
+    "back": "I am not used to getting up early. 'Be used to' is followed by -ing and means familiar with. Do not confuse it with 'used to do', which describes past habits."
+  },
+  {
+    "id": 385,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'I have not got round to answering his email yet.' Use: ROUND.",
+    "back": "I have not yet got round to answering his email. 'Get round to' takes -ing. In the British form 'got' is the past participle, and 'gotten' is not used."
+  },
+  {
+    "id": 386,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'We tolerate the noise because we have no choice.' Use: PUT.",
+    "back": "We have to put up with the noise. 'Put up with' is a three-part phrasal verb that keeps all three words together. The object comes after 'with'."
+  },
+  {
+    "id": 387,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'Everyone is eagerly awaiting the new film.' Use: LOOKING.",
+    "back": "Everyone is looking forward to the new film. 'Look forward to' takes a noun or -ing because 'to' is a preposition. Use the continuous with 'looking', not 'look'."
+  },
+  {
+    "id": 388,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'He does not take his friends' loyalty seriously.' Use: GRANTED.",
+    "back": "He takes his friends' loyalty for granted. 'Take for granted' is a fixed phrase. Keep the key word as 'granted' and do not turn it into 'grant'."
+  },
+  {
+    "id": 389,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'She will not make a decision until she has seen the figures.' Use: UNTIL.",
+    "back": "She will not decide until she has seen the figures. Use present perfect after 'until' for a future event. Do not write 'until she will have seen the figures'."
+  },
+  {
+    "id": 390,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'The decision is entirely your choice.' Use: UP.",
+    "back": "The decision is entirely up to you. 'Up to someone' means it is that person's responsibility. The key word 'up' stays unchanged and is followed by an object pronoun."
+  },
+  {
+    "id": 391,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Transform: 'It might rain, so take an umbrella.' Use: CASE.",
+    "back": "Take an umbrella in case it rains. 'In case' introduces a precaution, not a condition. It takes a present tense for future meaning, never 'will' or 'would'."
+  },
+  {
+    "id": 392,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 rule: how many words may you write in the gap, and does the key word count?",
+    "back": "Write 2 to 5 words in the gap, and the key word counts as one of them. Any answer outside that range is wrong, even if its meaning is correct."
+  },
+  {
+    "id": 393,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 rule: may you change the form of the key word?",
+    "back": "No. The key word must be used exactly as given and must not change in any way. Changing it, for example by adding -ing or -s, means the answer scores no marks."
+  },
+  {
+    "id": 394,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 rule: are contractions accepted in the gap?",
+    "back": "No. Contractions are not accepted in Part 4 answers, so write 'cannot', 'did not' and 'had better' in full. Each full form counts as separate words when you count."
+  },
+  {
+    "id": 395,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 scoring: how many marks does each question carry, and how are they split?",
+    "back": "Each of the six questions carries 2 marks. Candidates get 1 mark for each of the two parts of the answer that are correct, so partial answers can still earn a mark."
+  },
+  {
+    "id": 396,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 strategy: what should you check first after writing your answer?",
+    "back": "Read the whole second sentence with your answer in the gap. Check that the grammar fits and that the meaning matches the first sentence. Then count the words in the gap."
+  },
+  {
+    "id": 397,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 strategy: the key word is a noun you do not recognise in the structure. What do you do?",
+    "back": "Think of fixed expressions and collocations with that word first. Most Part 4 items test a known phrase or pattern, so recall sentences you have met with the key word before guessing."
+  },
+  {
+    "id": 398,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 strategy: your answer is more than five words long. What do you do?",
+    "back": "Shorten it or find a different structure. The permitted range is 2 to 5 words including the key word, so six or more cannot score."
+  },
+  {
+    "id": 399,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4 strategy: how should you use the words already printed around the gap?",
+    "back": "Treat them as clues. Words before and after the gap show which tense, article or preposition you need. Never repeat a word that already appears in the second sentence."
+  },
+  {
+    "id": 400,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Part 4: is it a problem if the meaning of your answer is correct but the grammar contains an error?",
+    "back": "Yes. Both meaning and grammar must be correct. Marks are given for accurate language, so a slip in tense or word order can lose the mark for that part."
+  },
+  {
+    "id": 401,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does 'reluctant' say about a speaker's attitude to a plan?",
+    "back": "It shows unwillingness, often with doubts. 'She was reluctant to accept the offer, though she did not say why.' Listen for hesitation and 'I suppose so' rather than direct refusal."
+  },
+  {
+    "id": 402,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What feeling does 'exasperated' report?",
+    "back": "Strong annoyance after something has gone on too long. 'He sounded exasperated when the printer failed for the third time.' Stress and a sigh usually signal it in the audio."
+  },
+  {
+    "id": 403,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What feeling does 'apprehensive' report?",
+    "back": "Worry about something that might happen. 'I was apprehensive about the interview, so I rehearsed answers.' It is milder than 'terrified' and often appears with 'about'."
+  },
+  {
+    "id": 404,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does 'relieved' report, and when does a speaker usually feel it?",
+    "back": "It reports the end of worry. 'I was relieved when the results arrived at last.' Listen for 'thank goodness' or 'at last' before the key point of the extract."
+  },
+  {
+    "id": 405,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What attitude does 'sceptical' show?",
+    "back": "Doubt about whether something is true or will work. 'She was sceptical about the new method.' A speaker may say 'I'm not convinced', so match the idea, not the exact word."
+  },
+  {
+    "id": 406,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What feeling does 'bewildered' report?",
+    "back": "Confusion because there is too much to understand. 'He was bewildered by the instructions.' It is stronger than 'puzzled' and often follows an unexpected event."
+  },
+  {
+    "id": 407,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What attitude does 'indifferent' show?",
+    "back": "Having no particular interest or preference. 'He seemed indifferent to the result.' Do not confuse it with 'unfriendly'. The speaker simply does not care either way."
+  },
+  {
+    "id": 408,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does 'thrilled' report?",
+    "back": "Great delight. 'We were thrilled with the new flat.' It is a gradable emotion, so options may offer 'pleased' for a weaker version of the same feeling."
+  },
+  {
+    "id": 409,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to reassure'. What is the speaker doing?",
+    "back": "Trying to make someone feel less worried. 'The doctor reassured her that the test was routine.' Listen for 'don't worry' and 'it's quite normal'."
+  },
+  {
+    "id": 410,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to justify'. What is the speaker doing?",
+    "back": "Giving reasons why a decision or action was right. 'He justified the delay by pointing to staff shortages.' Listen for 'because', 'the reason is' and 'after all'."
+  },
+  {
+    "id": 411,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to dismiss'. What is the speaker doing?",
+    "back": "Refusing to take an idea seriously. 'She dismissed the suggestion as unrealistic.' Listen for 'that's nonsense' or 'it will never work', often said briefly."
+  },
+  {
+    "id": 412,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to speculate'. What is the speaker doing?",
+    "back": "Guessing without firm evidence. 'Experts speculate that prices will rise.' Listen for 'perhaps', 'it might be' and 'I wonder if', and avoid options with 'state' or 'prove'."
+  },
+  {
+    "id": 413,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to concede'. What is the speaker doing?",
+    "back": "Admitting something is true, usually unwillingly. 'He conceded that the plan had flaws.' Listen for 'it's true that' and 'I suppose' before a 'but' clause."
+  },
+  {
+    "id": 414,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to emphasise'. What is the speaker doing?",
+    "back": "Giving special importance to a point. 'She emphasised that deadlines were firm.' Listen for stress, repetition and 'above all' or 'the key thing is'."
+  },
+  {
+    "id": 415,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Functional word: 'to criticise'. What is the speaker doing?",
+    "back": "Saying what is wrong with something. 'The author criticised the council for ignoring residents.' Listen for 'should have' and 'failed to', not for a neutral report."
+  },
+  {
+    "id": 416,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'I'm not with you.' What does the speaker mean?",
+    "back": "'I do not understand what you are saying.' It is informal spoken English. In the exam it may appear in an extract to show confusion, with 'sorry' before it."
+  },
+  {
+    "id": 417,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'That's a bit of a stretch.' What does it show?",
+    "back": "The speaker thinks an idea is hard to believe or goes too far. 'Calling it a masterpiece is a bit of a stretch.' It signals mild disagreement."
+  },
+  {
+    "id": 418,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'Fair enough.' What does it show?",
+    "back": "Acceptance of another person's point, sometimes with slight reluctance. 'You want to leave early? Fair enough.' It does not always mean full agreement."
+  },
+  {
+    "id": 419,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'Don't get me wrong.' What usually follows?",
+    "back": "A contrast. 'Don't get me wrong, I like her, but she is always late.' The speaker softens criticism first, so the real opinion follows the 'but'."
+  },
+  {
+    "id": 420,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'I'm in two minds.' What does it show?",
+    "back": "Indecision between two options. 'I'm in two minds about taking the job.' Options may tempt you with 'refusing' or 'accepting', so choose the one that shows uncertainty."
+  },
+  {
+    "id": 421,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'It's not my cup of tea.' What does it show?",
+    "back": "A polite way of saying you do not like something. 'Opera is not really my cup of tea.' The tone is mild and not rude, so avoid options about hatred."
+  },
+  {
+    "id": 422,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'It's easier said than done.' What does it show?",
+    "back": "That something sounds simple but is hard in practice. 'Saving money is easier said than done.' It often appears after someone gives advice."
+  },
+  {
+    "id": 423,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Colloquial phrase: 'You've got a point.' What does it show?",
+    "back": "The speaker partly agrees with the other person. 'You've got a point about the cost.' It usually comes before a 'but' that adds a further view."
+  },
+  {
+    "id": 424,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Listening Part 1: how many extracts, questions and listenings are there?",
+    "back": "Eight short extracts with one three-option question each. Every recording is heard twice, so use the first listening for the main idea and the second to confirm details."
+  },
+  {
+    "id": 425,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Listening Part 1 strategy: how do you deal with options that repeat words from the recording?",
+    "back": "Be careful. A word in the option that you hear is often a distractor. The correct option usually paraphrases the idea, so listen for meaning and attitude, not matching words."
+  },
+  {
+    "id": 426,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the word for a place to stay, as in 'student ___'?",
+    "back": "Accommodation, with double c and double m. Candidates often write one m. It is a favourite Part 2 answer, so learn it as 'two cs, two ms'."
+  },
+  {
+    "id": 427,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: which is correct, 'neccessary' or 'necessary'?",
+    "back": "Necessary, with one c and double s. Remember 'one collar and two sleeves'. Spelling mistakes lose the mark in Part 2 even when the word is clearly right."
+  },
+  {
+    "id": 428,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the word for something that happens, as in 'a common ___'?",
+    "back": "Occurrence, with double c and double r. The same rule gives 'occurred' and 'occurring'. Part 2 answers must be spelt correctly to score."
+  },
+  {
+    "id": 429,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: which is correct, 'seperate' or 'separate'?",
+    "back": "Separate. The tricky vowel is the first a (after p): sep-A-rate. Remember 'a rat' inside the word. 'Seperate' is a very common mistake in written answers."
+  },
+  {
+    "id": 430,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the noun from 'govern'?",
+    "back": "Government. Many learners drop the n and write 'goverment'. Say the word slowly as 'govern-ment' when you write it."
+  },
+  {
+    "id": 431,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the noun for the world around us?",
+    "back": "Environment, with an n before the m. Learners often write 'enviroment'. It is a frequent topic word in Part 2 recordings about nature and cities."
+  },
+  {
+    "id": 432,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: which is correct, 'embarass' or 'embarrass'?",
+    "back": "Embarrass, with double r and double s. Remember 'two rs and two ss'. The same pattern is in 'embarrassing' and 'embarrassment'."
+  },
+  {
+    "id": 433,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the word for a group that makes decisions?",
+    "back": "Committee, with double m, double t and double e. It is one of the few English words with three double letters, so practise writing it from memory."
+  },
+  {
+    "id": 434,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: how do you spell the noun for a promise of quality or repair?",
+    "back": "Guarantee. The u comes after g and before a. Learners often write 'garantee'. The verb has the same spelling."
+  },
+  {
+    "id": 435,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Spelling pitfall: does 'a lot' need one word or two?",
+    "back": "Two words: 'a lot'. 'Alot' is wrong. In Part 2 you rarely need it, but this error appears in many other spelling checks, so keep it separate."
+  },
+  {
+    "id": 436,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 answer form: how long is a typical answer?",
+    "back": "Usually one to three words, taken from the recording. The sentence gap shows what kind of word is needed. Do not add words that are already printed around the gap."
+  },
+  {
+    "id": 437,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 noun group: the gap follows 'a ___ of'. What do you write?",
+    "back": "A noun group, often a singular or plural noun that fits the grammar. Check 'a ___ of' for an article or number clue, and write only what you hear in the answer."
+  },
+  {
+    "id": 438,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 strategy: what should you do in the pause before the recording?",
+    "back": "Read each sentence and decide what word class is missing: noun, adjective, number or name. Predicting the type of word makes it easier to catch while you listen."
+  },
+  {
+    "id": 439,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 strategy: should you change the form of a word you hear?",
+    "back": "No. Write the word as you hear it, unless the gap grammar needs a plural. Do not paraphrase. The correct answer is a word or short phrase from the recording."
+  },
+  {
+    "id": 440,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 strategy: how do you use the second listening?",
+    "back": "Check answers you wrote and fill gaps you missed. Every part is heard twice. Make sure your word fits the grammar of the sentence, then check the spelling."
+  },
+  {
+    "id": 441,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Listening Part 2: how many questions are there, and what is the task?",
+    "back": "Ten sentence gaps are completed with a word or short phrase from one speaker's talk. The recording is heard twice, and the answers follow the order of the audio."
+  },
+  {
+    "id": 442,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2: are US and UK spellings both accepted?",
+    "back": "Yes. Both US and UK spellings are accepted in Listening Part 2, for example 'colour' and 'color'. Spelling must still be a real, recognisable word, and accuracy matters."
+  },
+  {
+    "id": 443,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how do you tell 'fifteen' from 'fifty' in the audio?",
+    "back": "'Fifteen' stresses the second syllable (fif-TEEN), while 'fifty' stresses the first (FIF-ty). The same difference works for 13 and 30, 14 and 40, and so on."
+  },
+  {
+    "id": 444,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how do you write a phone number heard as 'double seven'?",
+    "back": "Write 77. 'Double' means the digit twice, so 'double five' is 55. Learn this before the exam, because phone and booking numbers are common in Part 2."
+  },
+  {
+    "id": 445,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how should you write a date like 'the third of May'?",
+    "back": "Write 3 May or 3rd May, as long as the day and month are clear. Write what you hear in a form that is easy to read. Do not guess the year."
+  },
+  {
+    "id": 446,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how do you write 'two point five million'?",
+    "back": "Write 2.5 million. The word 'point' means a decimal point. Do not write 2,5 million or 25 million, which would be a different amount."
+  },
+  {
+    "id": 447,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how should you write a price like 'forty-nine ninety-five'?",
+    "back": "Write 49.95, with the currency only if the sentence does not already print it. Always check whether the gap already contains a currency sign."
+  },
+  {
+    "id": 448,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Number format: how do you write a time such as 'quarter to nine'?",
+    "back": "Write 8.45. Convert spoken forms into figures. If the sentence already says 'at ___ pm' you may only need the number, so look at the printed words first."
+  },
+  {
+    "id": 449,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 pitfall: what is a distractor in the recording?",
+    "back": "A word or number the speaker mentions and then corrects or rejects, such as 'the meeting is at ten, no sorry, eleven'. The answer is the final, corrected information."
+  },
+  {
+    "id": 450,
+    "domain": "listening_part_2_sentence_completion",
+    "front": "Part 2 strategy: what should you do if you miss an answer?",
+    "back": "Leave it, keep listening and return on the second hearing. Never leave a gap blank at the end, because an informed guess that fits the grammar can still score."
+  },
+  {
+    "id": 451,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: what does 'concede' signal, and how is it used?",
+    "back": "To admit something is true, usually reluctantly. 'The manager conceded that the project had overrun, but blamed late deliveries.' It often comes before 'but'."
+  },
+  {
+    "id": 452,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: 'dismiss'. What attitude does the speaker show?",
+    "back": "Rejection without serious thought. 'She dismissed the criticism as unfair.' If an option says the speaker 'welcomed' the idea, it is wrong."
+  },
+  {
+    "id": 453,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "What does 'insist' show about attitude, and which patterns follow it?",
+    "back": "Firm, determined insistence. 'He insisted on paying.' 'She insisted that he (should) leave.' It is stronger than 'suggest' or 'say'."
+  },
+  {
+    "id": 454,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: 'acknowledge'. Meaning and example?",
+    "back": "To accept that something is true or important. 'The director acknowledged that the team had been under pressure.' Less reluctant than 'concede'."
+  },
+  {
+    "id": 455,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: 'maintain'. Meaning and example?",
+    "back": "To go on stating something is true despite doubt. 'He maintained that the decision had been the right one.' It shows a fixed opinion."
+  },
+  {
+    "id": 456,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Phrasal verb: 'play down'. Meaning and example?",
+    "back": "To make something seem less important. 'She played down her role in the rescue.' In a Part 4 interview it may signal modesty rather than lack of success."
+  },
+  {
+    "id": 457,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Rank by certainty, strongest first: conceivably, definitely, might well, probably.",
+    "back": "Definitely, probably, might well, conceivably. 'It will definitely work' is stronger than 'It might well work'. Listen for hedges when options differ in strength."
+  },
+  {
+    "id": 458,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Which is stronger: 'It's bound to fail' or 'It could fail'?",
+    "back": "'It's bound to fail' expresses near certainty. 'It could fail' only shows possibility. Options that change the degree of certainty are common distractors."
+  },
+  {
+    "id": 459,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "A speaker says 'I suppose it's fair to say...'. What does this signal?",
+    "back": "Hedging: a careful, tentative opinion, not a firm claim. Do not choose an option that says the speaker is 'certain' or 'adamant'."
+  },
+  {
+    "id": 460,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Interviewer: 'Was it daunting?' Speaker: 'Well, it wasn't exactly a walk in the park.' What is implied?",
+    "back": "It was difficult. The speaker uses understatement and a negative form to agree indirectly. Listen for what is meant, not the words said."
+  },
+  {
+    "id": 461,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Listening Part 4: why can a word heard in the interview be a trap?",
+    "back": "Distractors often use words from the recording in a wrong context. Choose by overall meaning, never by matching a single word."
+  },
+  {
+    "id": 462,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Listening Part 4: what should you do before the interview begins?",
+    "back": "Read all seven stems and compare the three options for each question. Underline their key differences so you know what evidence to listen for."
+  },
+  {
+    "id": 463,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Listening Part 4: how do you use the second hearing?",
+    "back": "Use it to confirm your first answer and to check the options you were unsure of. Change an answer only if you hear clear evidence."
+  },
+  {
+    "id": 464,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Strategy: how does tone of voice help with implied meaning?",
+    "back": "Stress, laughter and pauses show feeling. A light, laughing tone suggests the speaker is not taking something seriously, even if the words sound negative."
+  },
+  {
+    "id": 465,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Listening Part 4: what is the official format?",
+    "back": "One interview or exchange with seven questions, each offering three options. Questions follow recording order, and the full recording is heard twice."
+  },
+  {
+    "id": 466,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: 'speculate'. Meaning and example?",
+    "back": "To form an opinion without full facts. 'Critics speculated that the company would close.' Signals guesswork, not certainty."
+  },
+  {
+    "id": 467,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Adjective: 'tentative'. Meaning and example?",
+    "back": "Not firmly decided or confident. 'They reached a tentative agreement.' 'She made a tentative suggestion.' Often matches 'cautious' in options."
+  },
+  {
+    "id": 468,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Collocation: 'have / hold / harbour ___ about a plan'. Which noun fits?",
+    "back": "Reservations: 'She had reservations about the plan.' It means mild doubts, often politely understated."
+  },
+  {
+    "id": 469,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Fix the error: 'She suggested me to take a break.'",
+    "back": "'She suggested that I take a break' or 'She suggested taking a break'. After 'suggest', never use object plus to-infinitive."
+  },
+  {
+    "id": 470,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Word family for 'certain': give noun, adverb, opposite adjective and a verb.",
+    "back": "Certainty, certainly, uncertain, certify (to confirm officially) or ascertain (to find out). Example: 'It is uncertain whether the plan will work.'"
+  },
+  {
+    "id": 471,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Phrase: 'stop short of saying'. What does it mean?",
+    "back": "To come close to saying something without actually saying it. 'He stopped short of calling the plan a failure.' It marks implied, not stated, meaning."
+  },
+  {
+    "id": 472,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Transformation pair: 'He denied taking the money.' What is the matching reported form?",
+    "back": "'He said he had not taken the money.' 'Deny' takes an -ing form, or 'that' plus a clause. Never 'deny to take'."
+  },
+  {
+    "id": 473,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Phrase: 'hint at'. What does it mean and how does it differ from 'state'?",
+    "back": "To suggest something indirectly. 'She hinted at a possible move abroad.' If the speaker hints, an option saying they 'announced' it is wrong."
+  },
+  {
+    "id": 474,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Adjective: 'adamant'. Meaning and example?",
+    "back": "Refusing to change your mind. 'He was adamant that he would not sign.' It is a strong attitude word, close to 'insist'."
+  },
+  {
+    "id": 475,
+    "domain": "listening_part_4_multiple_choice",
+    "front": "Reporting verb: 'admit' versus 'boast'. How do the attitudes differ?",
+    "back": "'Admit' shows unwilling honesty: 'He admitted he was nervous.' 'Boast' shows pride: 'She boasted about her results.' Choose by the speaker's feeling."
+  },
+  {
+    "id": 476,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Listening Part 3: what is gist listening?",
+    "back": "Listen for each of the five speakers' main idea, feeling or reason. Decide the overall message before matching it to one of the eight statements."
+  },
+  {
+    "id": 477,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Listening Part 3: why do statements rarely use a speaker's exact words?",
+    "back": "They paraphrase. Match the meaning of what you hear, such as 'it cost me a fortune' to 'the price was a surprise'."
+  },
+  {
+    "id": 478,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Listening Part 3: what happens to three of the eight statements?",
+    "back": "They remain unused. Cross out secure matches, but never force an extra statement to fit merely because it is still available."
+  },
+  {
+    "id": 479,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Listening Part 3: what is the official format?",
+    "back": "Five speakers give related monologues. Match one of eight statements to each speaker; five statements are used, three are extra, and the recording is heard twice."
+  },
+  {
+    "id": 480,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Listening Part 3: how do you tell attitude from opinion?",
+    "back": "Opinion is what a speaker thinks. Attitude and feeling show in tone, word choice and understatement. Listen to how it is said."
+  },
+  {
+    "id": 481,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'exasperated'. Meaning and example?",
+    "back": "Very annoyed because something goes on or cannot be changed. 'She was exasperated by the constant delays.'"
+  },
+  {
+    "id": 482,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'apprehensive'. Meaning and example?",
+    "back": "Worried about something that may happen. 'I felt apprehensive before the interview.' It is milder than 'terrified'."
+  },
+  {
+    "id": 483,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'bewildered'. Meaning and example?",
+    "back": "Very confused. 'He was bewildered by the instructions.' Differs from 'sceptical', which means doubting."
+  },
+  {
+    "id": 484,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'mortified'. Meaning and example?",
+    "back": "Extremely embarrassed. 'I was mortified when I forgot her name.' It is stronger than 'embarrassed'."
+  },
+  {
+    "id": 485,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'wistful'. Meaning and example?",
+    "back": "Sadly longing for something in the past. 'He gave a wistful smile as he looked at the old photographs.'"
+  },
+  {
+    "id": 486,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'sceptical'. Meaning and example?",
+    "back": "Doubting that something is true or will work. 'I'm sceptical about miracle diets.' Matches 'unconvinced' in an option."
+  },
+  {
+    "id": 487,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Adjective of feeling: 'ambivalent'. Meaning and example?",
+    "back": "Having mixed feelings. 'I'm ambivalent about moving abroad: I love the job but will miss my family.'"
+  },
+  {
+    "id": 488,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Gap: 'bitterly / highly / deeply' fit ___ disappointed, ___ critical, ___ grateful.",
+    "back": "Bitterly disappointed, highly critical, deeply grateful. Learning adverb and adjective pairs helps you spot feeling in the recording."
+  },
+  {
+    "id": 489,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Word family: resent. Give the verb, noun, adjective and adverb.",
+    "back": "Resent, resentment, resentful, resentfully. 'She felt resentful that her ideas were ignored.'"
+  },
+  {
+    "id": 490,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Word family: disappoint. Give the noun and three adjective or adverb forms.",
+    "back": "Disappointment, disappointed, disappointing, disappointingly. 'It was a disappointing result.' 'I was disappointed with it.'"
+  },
+  {
+    "id": 491,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Fix the error: 'He was annoyed for the delay.'",
+    "back": "'He was annoyed at (or by, or about) the delay.' Prepositions after feeling adjectives are often tested."
+  },
+  {
+    "id": 492,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'over the moon'. Meaning and example?",
+    "back": "Extremely happy. 'She was over the moon when she got the job.' It matches 'delighted' in an option."
+  },
+  {
+    "id": 493,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'at the end of my tether'. Meaning and example?",
+    "back": "Having no patience or energy left. 'With three deadlines, I was at the end of my tether.'"
+  },
+  {
+    "id": 494,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'the last straw'. Meaning and example?",
+    "back": "The final problem that makes a situation impossible to accept. 'When the train was cancelled again, it was the last straw.'"
+  },
+  {
+    "id": 495,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'out of the blue'. Meaning and example?",
+    "back": "Completely unexpectedly. 'An old friend rang me out of the blue.' It matches 'unexpected' or 'surprising'."
+  },
+  {
+    "id": 496,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'take something with a pinch of salt'. Meaning and example?",
+    "back": "To doubt that something is completely true. 'I take online reviews with a pinch of salt.' It shows a sceptical attitude."
+  },
+  {
+    "id": 497,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'get cold feet'. Meaning and example?",
+    "back": "To lose courage before something important. 'He got cold feet the night before the wedding.'"
+  },
+  {
+    "id": 498,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'not my cup of tea'. Meaning and example?",
+    "back": "Not something you like. 'Horror films are not really my cup of tea.' It is a polite, understated dislike."
+  },
+  {
+    "id": 499,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Idiom: 'sit on the fence'. Meaning and example?",
+    "back": "To refuse to choose between two sides. 'The minister sat on the fence over the new tax.'"
+  },
+  {
+    "id": 500,
+    "domain": "listening_part_3_multiple_matching",
+    "front": "Transformation pair: 'I regret not applying.' What is the matching form with 'wish'?",
+    "back": "'I wish I had applied.' 'Wish' plus past perfect expresses regret about the past. It shows how the speaker feels."
+  }
+]

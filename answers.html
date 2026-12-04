@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>B2FIRST Answer Keys and Explanations</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+         background: #F4F7FB; color: #1C2A3F; }
+  header { background: #1B3A6B; color: white; padding: 1.1rem 1rem; text-align: center; }
+  header h1 { font-size: 1.15rem; }
+  header p { font-size: 0.8rem; opacity: 0.85; margin-top: 0.25rem; }
+  main { max-width: 760px; margin: 0 auto; padding: 1rem; }
+  .tabs { display: flex; gap: 0.5rem; margin: 0.8rem 0 1rem; position: sticky;
+           top: 0; background: #F4F7FB; padding: 0.6rem 0; z-index: 5; }
+  .tab { flex: 1; padding: 0.6rem 0.4rem; border: 1px solid #C9D6E8; background: white;
+          border-radius: 8px; font-size: 0.9rem; font-weight: 600; color: #1B3A6B;
+          cursor: pointer; }
+  .tab.active { background: #1B3A6B; color: white; border-color: #1B3A6B; }
+  .test h2 { font-size: 1.05rem; margin: 0.4rem 0 0.8rem; color: #1B3A6B; }
+  .test ol { list-style-position: outside; padding-left: 1.6rem; }
+  .test li { background: white; border: 1px solid #E1E8F2; border-radius: 8px;
+              padding: 0.7rem 0.8rem; margin-bottom: 0.55rem; font-size: 0.92rem;
+              line-height: 1.5; }
+  .test li::marker { font-weight: 700; color: #1B3A6B; }
+  .cluster-box { border-left: 4px solid #1B3A6B; background: #EAF0F8;
+                  border-radius: 8px; padding: 0.7rem 0.9rem; margin: 1rem 0 0.6rem; }
+  .cluster-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em;
+                    text-transform: uppercase; color: #1B3A6B; margin-bottom: 0.35rem; }
+  .cluster-box p { font-size: 0.88rem; line-height: 1.55; }
+  .cluster-box p + p { margin-top: 0.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>B2FIRST Answer Keys and Explanations</h1>
+  <p>Numbered to match the practice tests in your printed study guide.</p>
+</header>
+<main>
+  <nav class="tabs">
+
+  </nav>
+
+</main>
+<script>
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll(".test").forEach(s => s.hidden = true);
+      document.getElementById("test" + btn.dataset.test).hidden = false;
+      window.scrollTo(0, 0);
+    });
+  });
+</script>
+</body>
+</html>
